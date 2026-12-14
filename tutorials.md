@@ -13,17 +13,17 @@
 
 ## 各浏览器安装教程
 
-- [谷歌浏览器](https://i375vnn0l4.feishu.cn/docx/OcKPdwWHvoe2WvxloJ1cUovRn3g)
-- [Edge浏览器](https://mcnurp13r0qt.feishu.cn/wiki/CjgXw206ViTEoXkUNNuc3iDBnmd)
-- [紫鸟浏览器](https://i375vnn0l4.feishu.cn/docx/CHl5dkDzZoqJZpxXMsScO7SAntl)
-- [站斧浏览器](https://i375vnn0l4.feishu.cn/docx/PjMKd9DUTov1i4x15TUcjAWYnub)
-- [360浏览器](https://mcnurp13r0qt.feishu.cn/wiki/HZWhwxbMCijDWfkXC81cDYgBn5f)
-- [稳卖浏览器](https://mcnurp13r0qt.feishu.cn/wiki/GBTAwIeYli5R37kaTWGcFwpLnOf)
-- [飞跨浏览器](https://mcnurp13r0qt.feishu.cn/wiki/Rpw5wUCQyipYLokSvV7cnKntnqe)
-- [云登浏览器](https://mcnurp13r0qt.feishu.cn/wiki/XIwRw7dZOiW9tqkXmSEcWZernTe)
-- [HubStudio浏览器](https://mcnurp13r0qt.feishu.cn/wiki/QWOtw81EsiO74mkhEgQcZut0n7g)
-- [AdsPower浏览器](https://mcnurp13r0qt.feishu.cn/wiki/YqsiwtI0Fio8ekkKQjFc2DNjnKb)
-- [比特浏览器](https://mcnurp13r0qt.feishu.cn/wiki/D4qPwtQaRiihGakrOj5clQJUnAj)
+- [谷歌浏览器](https://www.91jiguang.com/guides/tk-jiguang-plugin-install-tutorial#chrome)
+- [Edge浏览器](https://www.91jiguang.com/guides/tk-jiguang-plugin-install-tutorial#edge)
+- [紫鸟浏览器](https://www.91jiguang.com/guides/tk-jiguang-plugin-install-tutorial#ziniao)
+- [站斧浏览器](https://www.91jiguang.com/guides/tk-jiguang-plugin-install-tutorial#zhanfu)
+- [360浏览器](https://www.91jiguang.com/guides/tk-jiguang-plugin-install-tutorial#360)
+- [稳卖浏览器](https://www.91jiguang.com/guides/tk-jiguang-plugin-install-tutorial#wenmai)
+- [飞跨浏览器](https://www.91jiguang.com/guides/tk-jiguang-plugin-install-tutorial#feikua)
+- [云登浏览器](https://www.91jiguang.com/guides/tk-jiguang-plugin-install-tutorial#yundeng)
+- [HubStudio浏览器](https://www.91jiguang.com/guides/tk-jiguang-plugin-install-tutorial#hubstudio)
+- [AdsPower浏览器](https://www.91jiguang.com/guides/tk-jiguang-plugin-install-tutorial#adspower)
+- [比特浏览器](https://www.91jiguang.com/guides/tk-jiguang-plugin-install-tutorial#bitbrowser)
 
 ## 插件使用教程
 

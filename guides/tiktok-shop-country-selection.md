@@ -33,7 +33,7 @@ GPSR（通用产品安全法规）自 2024 年 12 月 13 日起适用于大多�
 
 EPR（生产者责任延伸）要求生产者、进口商或销售者按当地规则履行注册、申报和缴费等义务，用于覆盖回收和处理成本，不合规可能导致处罚或商品被下架。各国规则不同，要逐国确认。
 
-Sell Across Europe 让符合条件的欧盟卖家用一个商家中心账号，从母店（Home Shop）把合规商品通过 Global Listings 发布到其他欧洲市场。官方指南列出的目的地有德国、法国、意大利、西班牙、爱尔兰、波兰、荷兰、比利时、奥地利、葡萄牙、匈牙利、捷克和希腊。它不等于什么都能卖：食品饮料、营养补充剂、珠宝、母婴和二手商品在五个老站点不开放，图书在德国和法国不开放。
+Sell Across Europe 让符合条件的欧盟卖家用一个商家中心账号，从母店（Home Shop）把合规商品通过 Global Listings 发布到其他欧洲市场。官方指南列出的目的地有德国、法国、意大利、西班牙、爱尔兰、波兰、荷兰、比利时、奥地利、葡萄牙、匈牙利、捷克和希腊。它不等于什么都能卖：食品饮料、营养补充剂、珠宝、母婴和二手商品在所有站点都不开放，图书在德国和法国不开放。
 
 ## 第二层：计算真实单位经济模型
 
@@ -94,8 +94,8 @@ TikTok Shop 的经营不仅是上架商品，还依赖本地化内容、达人�
 - [TikTok Shop Expands Across Europe](https://newsroom.tiktok.com/tiktok-shop-expands-across-europe?lang=en-150)（TikTok Newsroom，2026-05-28）
 - [Registering for TikTok Shop](https://seller-us.tiktok.com/university/essay?knowledge_id=3396404588660481)（TikTok Shop 美国站学习中心，2025-07-21）
 - [New Shop Probation Program Requirements](https://seller-us.tiktok.com/university/essay?knowledge_id=3238037484062465)（TikTok Shop 美国站政策中心，2026-08-10）
-- [Sell Across Europe](https://seller.tiktokglobalshop.com/university/essay?knowledge_id=3535895299213076&default_language=zh-CN)（TikTok Shop 学习中心（欧洲），2026-11-03）
-- [General Product Safety Regulation (GPSR)](https://seller-de.tiktok.com/university/essay?knowledge_id=738740110133012&default_language=en-GB)（TikTok Shop 欧盟站学习中心，2026-09-30）
+- [Sell Across Europe](https://seller.tiktokglobalshop.com/university/essay?knowledge_id=3535895299213076&default_language=zh-CN)（TikTok Shop 学习中心（欧洲），2026-11-13）
+- [General Product Safety Regulation (GPSR)](https://seller-de.tiktok.com/university/essay?knowledge_id=738740110133012&default_language=en-GB)（TikTok Shop 欧盟站学习中心，2026-12-07）
 - [Introduction to Extended Producer Responsibility (EPR)](https://seller-it.tiktok.com/university/essay?knowledge_id=747565906249492&default_language=en-GB)（TikTok Shop 欧盟站学习中心，2026-10-12）
 - [FBT Rate Card & Frequently Asked Questions](https://seller-us.tiktok.com/university/essay?knowledge_id=3507056320268087)（TikTok Shop 美国站学习中心，2026-10-27）
 - [Policy Pulse (October 2026)](https://seller-us.tiktok.com/university/essay?knowledge_id=6747273381791534)（TikTok Shop 美国站政策月报，2026-11-05）
