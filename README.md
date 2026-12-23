@@ -4,7 +4,7 @@
 
 *TikTok Shop seller handbook in Chinese: product opportunities, flash sales, listing titles, compliance checks and AI video, plus 85 copy-ready prompts for AI product images and product videos.*
 
-最近同步：2026-12-23
+最近同步：2026-12-24
 
 ## 怎么用这份手册
 
@@ -18,7 +18,7 @@
 - [TK极光插件功能总览](./features.md)：49 项功能的完整清单，按 9 组用途整理。（更新 2026-12-23）
 - [TikTok Shop 秒杀活动批量创建](./features/flash-sale.md)：TK极光插件在 TikTok Shop 商家后台批量创建秒杀活动：按类目或全店选商品，支持按小时顺延、折扣或立减、最低价 SKU 单独设价及 SKU 总限购，未开始的秒杀活动可按标题关键词批量结束。（更新 2026-11-08）
 - [TikTok Shop 商品机会批量提报](./features/product-opportunity.md)：TK极光插件按类目为 TikTok Shop 全店商品匹配商机，支持只提报选中的商品、跳过已提报商品，也能在商机页模拟手动操作，自动整页提报。上架超过 30 天的商品也能提报。TK 商城商机数据可导出为 CSV，再交给 AI 分析。（更新 2026-12-14）
-- [TikTok Shop 达人批量邀约与站内信](./features/creator-outreach.md)：TK极光插件在 TikTok Shop 联盟达人页面内提供达人邀约工作台，支持「TikTok 实时」按官方条件筛达人、按达人等级分桶计额发送定向邀约，以及站内信并发发送与聊天记录防重续发。（更新 2026-12-16）
+- [TikTok Shop 达人批量邀约与站内信](./features/creator-outreach.md)：TK极光插件在 TikTok Shop 联盟达人页面内提供达人邀约工作台，支持「TikTok 实时」按官方条件筛达人、按达人等级分桶计额发送定向邀约，以及站内信并发发送与聊天记录防重续发。（更新 2026-12-23）
 - [TikTok Shop 热销选品与 1688/亚马逊同款采集](./features/sourcing.md)：TK极光插件串联 TikTok 销量榜单、商机热搜词、1688 与亚马逊以图搜款及妙手 ERP 采集箱 AI 优化，支持 TikTok 短链接批量转长链接、热卖榜导出和商品链接批量采集。（更新 2026-12-16）
 - [TikTok Shop AI 标题批量优化与 800px 高清侵权检测](./features/listing.md)：TK极光插件在商家后台商品列表批量改写 TikTok 商品标题并附中文释义，确认后写回店铺；800px 高清并发检测标题与主图侵权风险，按高风险优先排序，保护未授权品牌词过滤。（更新 2026-12-16）
 - [TikTok 达人带货视频批量下载、数据分析与 POD 模板导出](./features/creator-pod.md)：TK极光插件在达人主页自动统计播放/互动率/发片频率并批量下载无水印 MP4，支持商家后台灵感页最高 300 条视频批量保存及 FastMoss 热门视频下载，并提供 4 种 POD 服装商品表导出。（更新 2026-12-16）
