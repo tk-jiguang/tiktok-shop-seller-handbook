@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-12-23；更新：2026-12-23
 - 适合谁看：一直用 Veo 3.1 Fast 做带货镜头、现在要换模型的卖家和剪辑，以及程序里还写着 Veo 3.1 预览版型号的开发者。
+- 实时价格、规格和近 7 天成功率：[Gemini Omni 1.2](https://vi.91jiguang.com/models/gemini-omni-1-2)、[Veo 3.1](https://vi.91jiguang.com/models/veo-3-1)
 - 网页版：https://www.91jiguang.com/guides/veo-3-1-fast-retired-omni-1-2-or-veo-3-1-lite
 
 ## 要点

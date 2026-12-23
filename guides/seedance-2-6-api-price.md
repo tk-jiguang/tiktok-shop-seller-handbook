@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-12-20；更新：2026-12-23
 - 适合谁看：要做 15–30 秒带货短视频、剧情片的卖家，以及要在 Agent 或程序里批量调用 Seedance 2.6 的开发者。
+- 实时价格、规格和近 7 天成功率：[Seedance 2.6](https://vi.91jiguang.com/models/seedance-2-6)
 - 网页版：https://www.91jiguang.com/guides/seedance-2-6-api-price
 
 ## 要点

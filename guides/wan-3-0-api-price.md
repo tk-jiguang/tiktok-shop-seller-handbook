@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-12-23；更新：2026-12-23
 - 适合谁看：要做人物出镜的长片段、想用万相照着参考视频拍的卖家，以及要用 API、MCP 调用 Wan 3.0 的开发者。
+- 实时价格、规格和近 7 天成功率：[Wan 3.0](https://vi.91jiguang.com/models/wan-3-0)
 - 网页版：https://www.91jiguang.com/guides/wan-3-0-api-price
 
 ## 要点

@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-09-06；更新：2026-09-12
 - 适合谁看：需要为 TikTok Shop、跨境电商或商品短视频准备场景图与内容素材的卖家和设计团队。
+- 现成的提示词：[商品图提示词，按版式挑](https://vi.91jiguang.com/prompts#layout)
 - 网页版：https://www.91jiguang.com/guides/ai-product-image-generator
 
 ## 要点

@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-12-23；更新：2026-12-23
 - 适合谁看：要批量出商品图、需要先算清每张成本的开发者和电商团队。
+- 实时价格、规格和近 7 天成功率：[Nano Banana 3](https://vi.91jiguang.com/models/nano-banana-3)
 - 网页版：https://www.91jiguang.com/guides/nano-banana-3-api-price
 
 ## 要点

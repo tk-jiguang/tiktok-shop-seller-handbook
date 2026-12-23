@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-12-23；更新：2026-12-23
 - 适合谁看：要批量做口播、街头采访、测评类带货短视频和封面海报的卖家，以及要用 API、MCP 调用 Muse 的开发者。
+- 实时价格、规格和近 7 天成功率：[Muse 2.0](https://vi.91jiguang.com/models/muse-video-2)、[Muse Image 2.0](https://vi.91jiguang.com/models/muse-image-2)
 - 网页版：https://www.91jiguang.com/guides/muse-api-price
 
 ## 要点

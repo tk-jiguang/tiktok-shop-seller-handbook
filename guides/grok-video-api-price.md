@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-12-23；更新：2026-12-23
 - 适合谁看：要大量出短镜头测素材的卖家，以及想在国内用 API、MCP 调用 Grok 视频的开发者。
+- 实时价格、规格和近 7 天成功率：[Grok 1.5](https://vi.91jiguang.com/models/grok-imagine-video-1-5)
 - 网页版：https://www.91jiguang.com/guides/grok-video-api-price
 
 ## 要点

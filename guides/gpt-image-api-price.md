@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-12-20；更新：2026-12-23
 - 适合谁看：要批量做商品主图、海报、详情页动图的卖家，以及要在 Agent 或程序里调用 GPT-Image 出图的开发者。
+- 实时价格、规格和近 7 天成功率：[GPT-Image-2.6](https://vi.91jiguang.com/models/gpt-image-2-6)、[GPT-Image-2.5](https://vi.91jiguang.com/models/gpt-image-2-5)、[GPT-Image-2](https://vi.91jiguang.com/models/gpt-image-2)
 - 网页版：https://www.91jiguang.com/guides/gpt-image-api-price
 
 ## 要点

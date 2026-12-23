@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-12-20；更新：2026-12-23
 - 适合谁看：要批量做 TikTok 带货短视频的卖家，以及想在 Claude Code、Cursor 或自己的程序里直接调用 Seedance 2.0 的开发者。
+- 实时价格、规格和近 7 天成功率：[Seedance 2.0](https://vi.91jiguang.com/models/seedance-2-0)
 - 网页版：https://www.91jiguang.com/guides/seedance-2-0-api-price
 
 ## 要点

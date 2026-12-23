@@ -1,6 +1,8 @@
 # TikTok Shop 卖家运营手册
 
-> 面向 TikTok Shop 跨境卖家的运营手册：商品机会提报、秒杀活动、选品、标题优化、侵权自查、AI 带货短视频和商品图，每篇先给直接回答，再讲做法和常见问题；涉及平台规则的篇目列出官方出处和核对日期。由 TK极光团队维护，内容与 [TK极光官网](https://www.91jiguang.com) 同步。
+> 面向 TikTok Shop 跨境卖家的运营手册：商品机会提报、秒杀活动、选品、标题优化、侵权自查、AI 带货短视频和商品图，每篇先给直接回答，再讲做法和常见问题；涉及平台规则的篇目列出官方出处和核对日期。另附 85 条能直接复制的商品图、带货视频提示词。由 TK极光团队维护，内容与 [TK极光官网](https://www.91jiguang.com) 同步。
+
+*TikTok Shop seller handbook in Chinese: product opportunities, flash sales, listing titles, compliance checks and AI video, plus 85 copy-ready prompts for AI product images and product videos.*
 
 最近同步：2026-12-23
 
@@ -91,6 +93,14 @@
 
 - [TikTok Shop 热点周分析：黑五备战、履约售后规则与 Seller AI](./tiktok-shop-hot-topics.md)：TK极光整理 TikTok Shop 本周热点，覆盖美国站黑五网一资格、发货时限与退货期延长、API 取消单计责、商品页与定价规则、Seller AI、假日趋势和 Sell Across Europe。（更新 2026-11-08）
 - [TikTok Shop 热点周分析：大促、AI 创意与多市场运营](./tiktok-shop-hot-topics/2026-06-23.md)：TK极光整理 TikTok Shop 本周热点，覆盖 Deals For You Days、Symphony Agent、Smart Promotion、商品页合规、达人合作、欧洲和日本市场机会。（更新 2026-11-08）
+
+## 电商提示词精选（85 条，可以直接复制）
+
+[提示词目录](./prompts.md)：每条都是全文，配示例图；完整的 414 条在[在线提示词库](https://vi.91jiguang.com/prompts)，看和复制都免费。
+
+- 商品图，按版式找：[白底主图](./prompts/white-background.md)、[场景生活图](./prompts/lifestyle-scene.md)、[九宫格](./prompts/nine-grid.md)、[六宫格](./prompts/six-grid.md)、[细节特写](./prompts/detail-close-up.md)、[多视角](./prompts/multi-angle.md)、[卖点标注](./prompts/selling-points.md)、[活动促销](./prompts/sale-promotion.md)、[前后对比](./prompts/before-after.md)、[尺寸规格](./prompts/size-guide.md)、[套装礼盒](./prompts/gift-set.md)、[模特上身](./prompts/model-wearing.md)、[创意视觉](./prompts/creative-visual.md)
+- 带货视频，按拍法找：[真人口播](./prompts/ugc-talking-video.md)、[开箱体验](./prompts/unboxing-video.md)、[卖点演示](./prompts/product-demo-video.md)、[创意短片](./prompts/creative-ad-video.md)
+- 节日大促：[圣诞节](./prompts/christmas.md)、[黑色星期五](./prompts/black-friday.md)、[万圣节](./prompts/halloween.md)、[情人节](./prompts/valentines-day.md)、[新年](./prompts/new-year.md)、[农历新年](./prompts/lunar-new-year.md)、[母亲节](./prompts/mothers-day.md)、[网络星期一](./prompts/cyber-monday.md)、[父亲节](./prompts/fathers-day.md)、[感恩节](./prompts/thanksgiving.md)、[春季焕新](./prompts/spring-refresh.md)、[复活节](./prompts/easter.md)、[美国独立日](./prompts/independence-day.md)、[夏日清仓](./prompts/summer-clearance.md)、[返校季](./prompts/back-to-school.md)
 
 ## 关于 TK极光
 

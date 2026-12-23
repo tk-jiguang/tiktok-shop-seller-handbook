@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-12-11；更新：2026-12-23
 - 适合谁看：要批量做 TikTok 带货短视频、需要真人出镜或照着爆款拍的卖家和内容团队。
+- 实时价格、规格和近 7 天成功率：[Seedance 2.5](https://vi.91jiguang.com/models/seedance-2-5)
 - 网页版：https://www.91jiguang.com/guides/seedance-2-5-guide
 
 ## 要点

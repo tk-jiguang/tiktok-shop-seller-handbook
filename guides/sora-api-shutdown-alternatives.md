@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-12-23；更新：2026-12-23
 - 适合谁看：程序里还在调用 sora-2 或 sora-2-pro、需要尽快换接口的开发者，以及以前用 Sora 出片、现在要找新模型的内容团队。
+- 按实时价格排的榜单：[一次能出最长视频的 AI 模型](https://vi.91jiguang.com/models/top/longest-ai-video-models)、[支持参考视频的 AI 视频模型](https://vi.91jiguang.com/models/top/reference-video-models)
 - 网页版：https://www.91jiguang.com/guides/sora-api-shutdown-alternatives
 
 ## 要点

@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-07-18；更新：2026-09-06
 - 适合谁看：需要稳定产出 TikTok 带货短视频，但脚本、剪辑或多语言制作人手不足的团队。
+- 现成的提示词：[带货视频提示词，按拍法挑](https://vi.91jiguang.com/prompts#video)
 - 网页版：https://www.91jiguang.com/guides/ai-tiktok-short-video-generator
 
 ## 要点

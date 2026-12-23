@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-12-11；更新：2026-12-23
 - 适合谁看：要大量做口播、街头采访、真实测评这类 UGC 风格带货视频的卖家。
+- 实时价格、规格和近 7 天成功率：[Muse 2.0](https://vi.91jiguang.com/models/muse-video-2)
 - 网页版：https://www.91jiguang.com/guides/muse-video-model-guide
 
 ## 要点

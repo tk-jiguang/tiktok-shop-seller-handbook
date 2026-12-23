@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-12-20；更新：2026-12-23
 - 适合谁看：要做人物表情、口播类带货短视频镜头的卖家，以及要用 API、MCP 调用 Vidu Q4 的开发者。
+- 实时价格、规格和近 7 天成功率：[Vidu Q4](https://vi.91jiguang.com/models/vidu-q4)
 - 网页版：https://www.91jiguang.com/guides/vidu-q4-api-price
 
 ## 要点

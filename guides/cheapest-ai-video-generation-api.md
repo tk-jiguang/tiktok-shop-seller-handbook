@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-12-23；更新：2026-12-23
 - 适合谁看：要把视频生成接进自己的程序或 Agent、需要先比清楚单价的开发者，以及按条数做预算的内容团队。
+- 按实时价格排的榜单：[每秒最便宜的 AI 视频模型](https://vi.91jiguang.com/models/top/cheapest-ai-video-models)、[按次计费的 AI 视频模型](https://vi.91jiguang.com/models/top/pay-per-clip-video-models)
 - 网页版：https://www.91jiguang.com/guides/cheapest-ai-video-generation-api
 
 ## 要点

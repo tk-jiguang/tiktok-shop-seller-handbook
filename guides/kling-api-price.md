@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-12-20；更新：2026-12-23
 - 适合谁看：要做长镜头叙事、首尾帧过渡视频的卖家和内容团队，以及要用 API、MCP 调用可灵的开发者。
+- 实时价格、规格和近 7 天成功率：[可灵 4.5](https://vi.91jiguang.com/models/kling-4-5)、[可灵 4.0](https://vi.91jiguang.com/models/kling-4-0)
 - 网页版：https://www.91jiguang.com/guides/kling-api-price
 
 ## 要点

@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-12-20；更新：2026-12-23
 - 适合谁看：想在国内用上谷歌 Veo 做带货短视频镜头的卖家，以及要用 API、MCP 批量调用 Veo 3.1 的开发者。
+- 实时价格、规格和近 7 天成功率：[Veo 3.1](https://vi.91jiguang.com/models/veo-3-1)
 - 网页版：https://www.91jiguang.com/guides/veo-3-1-api-price
 
 ## 要点

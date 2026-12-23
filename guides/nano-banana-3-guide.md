@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-12-11；更新：2026-12-23
 - 适合谁看：要做商品主图、详情页大图、海报改价和抠图的 TikTok Shop 与跨境电商卖家。
+- 实时价格、规格和近 7 天成功率：[Nano Banana 3](https://vi.91jiguang.com/models/nano-banana-3)
 - 网页版：https://www.91jiguang.com/guides/nano-banana-3-guide
 
 ## 要点

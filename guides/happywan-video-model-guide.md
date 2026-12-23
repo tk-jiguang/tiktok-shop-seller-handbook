@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-12-11；更新：2026-12-23
 - 适合谁看：要做一镜到底长视频、商品展示视频，或者想照着参考视频出片的卖家。
+- 实时价格、规格和近 7 天成功率：[HappyWan](https://vi.91jiguang.com/models/happywan)
 - 网页版：https://www.91jiguang.com/guides/happywan-video-model-guide
 
 ## 要点

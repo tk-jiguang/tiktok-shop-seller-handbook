@@ -6,6 +6,7 @@
 - 作者：TK极光团队
 - 发布：2026-12-23；更新：2026-12-23
 - 适合谁看：每天要出几十条视频、排期卡得紧的带货团队，以及第一次挑 AI 视频模型、不知道该看哪几个数字的卖家。
+- 每 30 分钟更新的榜单：[AI 模型成功率和出片时间排行](https://vi.91jiguang.com/models/top/ai-model-success-rate)
 - 网页版：https://www.91jiguang.com/guides/ai-video-model-success-rate-speed-price
 
 ## 要点
