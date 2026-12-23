@@ -1,16 +1,16 @@
-# 在 Claude Code、Codex 里批量出商品图和带货视频：极光 AI 接入教程（2026 年 12 月）
+# Claude Code、Cursor、Codex 能生成图片和视频吗？极光 AI 接入教程
 
-> 登录 vi.91jiguang.com/developer，选你在用的 Agent（Claude Code、Codex、Cursor、豆包、Trae 等）复制接入指令发给它，Agent 会自己配好极光 AI 的 MCP（https://vi.91jiguang.com/api/mcp）。之后网页上能用的图片和视频模型 Agent 都能调，按积分扣费，价格和网页一样。开源仓库 tk-jiguang/jiguang-ai-skills 有 23 个电商 Skills，用 npx skills add tk-jiguang/jiguang-ai-skills 安装。
+> 能，接一个带图片和视频模型的 MCP 就行。登录 vi.91jiguang.com/developer，选你在用的 Agent（Claude Code、Cursor、Codex、豆包、Trae 等），把接入指令复制发给它，它会自己配好极光 AI 的 MCP。之后直接说「用 Nano Banana 3 出一张 4K 主图」「做一条 10 秒竖屏视频」，Agent 就会调用模型出图出视频，价格和网页一样按积分扣，生成失败自动退回。写程序的可以直接调 HTTP 接口，下面有请求示例。
 
-- 栏目：TikTok Shop 运营指南 · AI 接入
+- 栏目：运营指南 · AI 模型价格与 API
 - 作者：TK极光团队
-- 发布：2026-12-11；更新：2026-12-11
+- 发布：2026-12-11；更新：2026-12-23
 - 适合谁看：已经在用 Claude Code、Codex、Cursor 等 AI Agent，想批量出商品图、带货视频的卖家和技术团队。
 - 网页版：https://www.91jiguang.com/guides/claude-code-codex-ecommerce-ai
 
 ## 要点
 
-- 在开发者中心选 Agent、复制指令发过去，配置由 Agent 自己完成
+- Claude Code、Cursor、Codex 都能接：在开发者中心复制指令发过去，配置由 Agent 自己完成
 - 出图出视频、放进画布、爆款复刻、只读店铺数据都能在对话里做
 - 查模型和报价不扣积分，网络断了重试不会重复扣费
 
@@ -37,9 +37,63 @@
 
 ## 手动配置 MCP
 
-在 Agent 的 MCP 配置里加一个服务，名字建议叫 ai-media，地址填 https://vi.91jiguang.com/api/mcp，请求头带 Authorization: Bearer 加你的 API Key（形如 jg_live_...）。不同 Agent 的字段名略有不同，type 可能写作 http 或 streamable-http。
+在 Agent 的 MCP 配置里加一个服务，名字建议叫 ai-media，地址填 https://vi.91jiguang.com/api/mcp，请求头带 Authorization: Bearer 加你的 API Key（形如 jg_live_...）。不同 Agent 的字段名略有不同，type 可能写作 http 或 streamable-http，地址字段可能叫 url 或 httpUrl。
 
-不支持 MCP 的 Agent，也可以直接调 HTTP 接口，地址是 https://vi.91jiguang.com/api/v1，完整文档在 vi.91jiguang.com/developers/docs。API Key 只放在本机的环境变量或配置文件里，不要写进公开仓库，也不要截图发出去。
+下面两段里的 <API_KEY> 都要换成你在开发者中心创建的 Key，尖括号一起去掉。
+
+API Key 只放在本机的环境变量或配置文件里，不要写进公开仓库，也不要截图发出去。
+
+Claude Code：一行命令添加，所有项目都能用
+
+```bash
+claude mcp add --scope user --transport http ai-media https://vi.91jiguang.com/api/mcp --header "Authorization: Bearer <API_KEY>"
+```
+
+Cursor 这类用 JSON 配置的 Agent：加进 MCP 配置文件
+
+```json
+{
+  "mcpServers": {
+    "ai-media": {
+      "type": "http",
+      "url": "https://vi.91jiguang.com/api/mcp",
+      "headers": { "Authorization": "Bearer <API_KEY>" }
+    }
+  }
+}
+```
+
+- 加好以后让 Agent 先列一下视频模型。查模型不扣积分，能列出来就是接通了
+- 能列出模型、但生成时报 invalid_api_key，是请求头里没带上 Key，检查 Authorization 那一行
+- 本地的图片、视频、音频，Agent 会先上传再当参考素材用；网上的图片链接可以直接用
+
+## 自己写程序：提交任务、等结果
+
+不用 Agent，或者 Agent 不支持 MCP，就直接调 HTTP 接口，地址是 https://vi.91jiguang.com/api/v1，完整文档在 vi.91jiguang.com/developers/docs。所有图片和视频模型都是同一个接口、同一种写法，换模型只改 model 和 parameters。
+
+1. 在开发者中心创建 API Key，存进环境变量 AI_MEDIA_API_KEY
+2. 用 GET /api/v1/models 查模型 ID、可选参数和价格，这一步不用 Key
+3. POST /api/v1/generations 提交任务，返回一个 gen_ 开头的任务 ID；想先知道要扣多少积分，在这个地址后面加 ?validate_only=true 试算，不会真的提交
+4. 用 GET /api/v1/generations/{任务 ID} 查状态，变成 succeeded 就到 output.assets 里取图片或视频地址，failed 会自动退回积分
+
+HTTP：用 Nano Banana 3 出一张 2K 商品图
+
+```bash
+curl -X POST "https://vi.91jiguang.com/api/v1/generations" \
+  -H "Authorization: Bearer $AI_MEDIA_API_KEY" \
+  -H "Content-Type: application/json" \
+  -H "Idempotency-Key: tee-demo-001" \
+  -d '{
+    "model": "nano-banana-3",
+    "input": { "prompt": "白色纯棉圆领 T 恤，正面平铺，纯白背景，柔和棚拍光，电商主图" },
+    "parameters": { "resolution": "2K", "aspect_ratio": "1:1", "compress": true }
+  }'
+```
+
+- 图片一般 1 分钟左右，视频一般 3–10 分钟，忙的时候会更久。没到结束状态前不要重新提交，接着查原来的任务 ID
+- 网络断了要重试，就用同一个 Idempotency-Key 和同样的请求内容，不会重复扣积分
+- 参考图放在 input.images，可以直接写公开的图片链接；参考视频和参考音频要先用 POST /api/v1/uploads 上传，再把素材 ID 放进 input.videos、input.audios
+- 不是每个模型都收参考视频和音频，看 /api/v1/models 里这个模型的 input，没有的字段传了会被拒
 
 ## 23 个开源电商 Skills
 
@@ -73,6 +127,10 @@ GitHub 仓库 tk-jiguang/jiguang-ai-skills（MIT 许可）把电商卖家常做�
 
 ## 常见问题
 
+### Claude Code 能生成图片吗？能做视频吗？
+
+接上极光 AI 的 MCP 后都能。Agent 负责写提示词、选模型和提交，图片和视频由 Nano Banana 3、GPT-Image、Seedance、可灵这些模型生成，结果地址会直接回到对话里。Cursor 和 Codex 一样。
+
 ### 需要会写代码吗？
 
 不需要。在开发者中心复制指令发给 Agent，剩下的配置 Agent 自己完成。
@@ -91,9 +149,10 @@ Skills 仓库本身免费开源，用它出图出视频时按极光 AI 的积分
 
 ## 相关指南
 
-- [Nano Banana 3 国内怎么用？8K 商品图多少钱、能做什么（2026 年 12 月）](./nano-banana-3-guide.md)
-- [Seedance 2.5 国内怎么用？30 秒带货视频多少钱，三个版本怎么选（2026 年 12 月）](./seedance-2-5-guide.md)
-- [TikTok 带货视频和商品图用什么 AI 做？极光 AI 创作平台功能和价格（2026 年 12 月）](./jiguang-ai-creation-platform.md)
+- [Nano Banana 3 国内怎么用？8K 商品图多少钱、能做什么](./nano-banana-3-guide.md)
+- [最便宜的 AI 视频生成 API 是哪个？28 款在售型号按每秒价格排（2026 年 12 月）](./cheapest-ai-video-generation-api.md)
+- [Seedance 2.5 国内怎么用？30 秒带货视频多少钱，版本怎么选](./seedance-2-5-guide.md)
+- [TikTok 带货视频和商品图用什么 AI 做？极光 AI 功能和价格](./jiguang-ai-creation-platform.md)
 - [AI生成商品图怎么做？从参考图、提示词到电商场景图的实操指南](./ai-product-image-generator.md)
 
 ---

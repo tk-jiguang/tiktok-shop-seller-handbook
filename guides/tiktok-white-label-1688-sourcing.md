@@ -1,10 +1,10 @@
-# TikTok 爆品怎么找 1688 货源？截流选品「潜力白牌」和「国内有货」用法（2026 年 12 月）
+# TikTok 爆品怎么找 1688 货源？「潜力白牌」和「国内有货」用法
 
 > 在 TK运营中心的「TK截流选品」里选国家，打开「潜力白牌」（去掉品牌货、官方店、大牌 IP、食品药品、带电和液体化妆品，只留总销 10–3000、评分 0 或 4.2 以上、最近在涨的，按近期涨量排），再打开「国内有货」（每天用 1688 以图搜图，同款至少 3 家、单件利润 ¥25 以上且利润率 25% 以上）。「国内同款」列直接显示几家有货、进价和估算利润。
 
-- 栏目：TikTok Shop 运营指南 · 选品方法
+- 栏目：运营指南 · 选品与货源
 - 作者：TK极光团队
-- 发布：2026-12-11；更新：2026-12-11
+- 发布：2026-12-11；更新：2026-12-23
 - 适合谁看：做 TikTok Shop 跨境、想从各国在涨的白牌商品里找国内货源的卖家。
 - 网页版：https://www.91jiguang.com/guides/tiktok-white-label-1688-sourcing
 
@@ -93,7 +93,7 @@
 - [TikTok Shop 选品怎么选？用商品机会和市场数据建立选品框架](./tiktok-shop-product-selection.md)
 - [TikTok Shop 多店铺怎么管？TK运营中心把违规、健康分、保证金和回款放进一个后台](./tk-operations-center-multi-shop.md)
 - [TikTok 达人邀约怎么批量发？TK极光插件的找达人、选品采集和 1688 找同款](./tk-jiguang-creator-outreach-sourcing.md)
-- [TikTok Shop 店铺是否侵权？上架前的商标、素材与专利检查](./tiktok-shop-infringement-check.md)
+- [TikTok Shop 上架前怎么检查商品是否侵权？商标、素材、专利自查清单](./tiktok-shop-infringement-check.md)
 
 ---
 

@@ -2,7 +2,7 @@
 
 > 产品采集工具的核心是准确整理商品资料，而不是把任意页面一键复制到店铺。选择时要看标题、属性、SKU、图片和价格能否正确映射，是否支持去重、预览、错误记录和人工编辑；同时确认数据访问、素材版权、品牌授权和平台规则。
 
-- 栏目：TikTok Shop 运营指南 · 商品采集
+- 栏目：运营指南 · 选品与货源
 - 作者：TK极光团队
 - 发布：2026-07-18；更新：2026-11-08
 - 适合谁看：从供应商、ERP 或自有资料库整理 TikTok Shop 商品，且 SKU 较多的运营团队。
@@ -102,11 +102,11 @@ TK极光的采集入口放在「商品机会」：在商机列表用以图搜款
 
 ## 官方规则出处
 
-以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前以商家后台和原文最新版本为准。
+以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前请以商家后台和原文最新版本为准。
 
-- [Intellectual Property Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=6837901778306818)（TikTok Shop 美国站政策中心，2026-10-09）
+- [Intellectual Property Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=6837901778306818)（TikTok Shop 美国站政策中心，2026-12-03）
 - [Requirements for Brand Authorization](https://seller-us.tiktok.com/university/essay?knowledge_id=2419888845686570)（TikTok Shop 美国站学习中心，2026-10-09）
-- [Product Listing Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=3196690250417921)（TikTok Shop 美国站政策中心，2026-11-06）
+- [Product Listing Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=3196690250417921)（TikTok Shop 美国站政策中心，2026-12-13）
 - [Product Listing: What You Need to Know](https://seller-us.tiktok.com/university/essay?knowledge_id=7073362639816491)（TikTok Shop 美国站学习中心，2026-10-09）
 - [Bulk Listing Tool](https://seller-uk.tiktok.com/university/essay?knowledge_id=7753847099885314)（TikTok Shop 英国站功能指南，2025-08-07）
 - [Avoiding Duplicate Listings: Best Practices for Sellers](https://seller-us.tiktok.com/university/essay?knowledge_id=4404650481682190)（TikTok Shop 美国站学习中心，2026-06-26）
@@ -115,8 +115,9 @@ TK极光的采集入口放在「商品机会」：在商机列表用以图搜款
 ## 相关指南
 
 - [TikTok Shop 选品怎么选？用商品机会和市场数据建立选品框架](./tiktok-shop-product-selection.md)
-- [TikTok 产品标题怎么优化？兼顾搜索、可读性与合规的写法](./tiktok-product-title-optimization.md)
-- [TikTok Shop 店铺是否侵权？上架前的商标、素材与专利检查](./tiktok-shop-infringement-check.md)
+- [TikTok 爆品怎么找 1688 货源？「潜力白牌」和「国内有货」用法](./tiktok-white-label-1688-sourcing.md)
+- [TikTok Shop 商品标题怎么优化？写法结构、AI 工具和合规检查](./tiktok-product-title-optimization.md)
+- [TikTok Shop 上架前怎么检查商品是否侵权？商标、素材、专利自查清单](./tiktok-shop-infringement-check.md)
 
 ---
 

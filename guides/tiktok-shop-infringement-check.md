@@ -1,10 +1,10 @@
-# TikTok Shop 店铺是否侵权？上架前的商标、素材与专利检查
+# TikTok Shop 上架前怎么检查商品是否侵权？商标、素材、专利自查清单
 
 > 是否侵权不能只看商品标题有没有品牌词。需要同时检查商品本体、包装、商标、图片视频、字体音乐、人物形象、外观设计、专利与供应链授权。自动检测适合做第一轮风险提示，但不能替代权利数据库检索、授权文件核验和必要的专业法律意见。
 
-- 栏目：TikTok Shop 运营指南 · 合规风控
+- 栏目：运营指南 · 新店起步与合规
 - 作者：TK极光团队
-- 发布：2026-07-18；更新：2026-11-08
+- 发布：2026-07-18；更新：2026-12-23
 - 适合谁看：准备上新、从供应商采集商品、使用达人或 AI 素材，以及收到平台知识产权提示的卖家。
 - 网页版：https://www.91jiguang.com/guides/tiktok-shop-infringement-check
 
@@ -48,9 +48,29 @@ TikTok Shop 知识产权政策把禁止行为分成假货、商标侵权、著�
 
 ## 卖别人的品牌，先过品牌授权
 
-销售带第三方商标的商品，可能需要先在商家中心的 Qualification Center 申请品牌授权。美国站的申请身份分为商标所有人、一级授权卖家、二级授权卖家，以及联名或授权合作。提交的文件要和商标信息一致，并且在有效期内。
+销售带第三方商标的商品，可能需要先在商家中心的 Qualification Center 申请品牌授权。美国站的申请途径有四种：商标所有人、一级授权卖家、二级授权卖家，以及采购凭证（Proof of Purchase，目前是邀请制试点）；联名合作另有一套要求。提交的文件要和商标信息一致，并且在有效期内。
 
 直播拍卖的要求更严：美国站从 2026 年 10 月 15 日起，直播拍卖一线（T1）品牌商品之前必须已有有效的品牌授权或购买凭证，平台要求时需要在 48 小时内提交。
+
+## 没有品牌授权书，能用采购凭证吗？美国站的新要求
+
+TikTok Shop 美国站政策中心在 2026 年 12 月 21 日更新了《Requirements for Proof of Purchase》。按这份说明，采购凭证是申请品牌授权的一种途径，目前是邀请制试点：在品牌授权申请里看不到 Proof of Purchase 选项，就是还没被选中，要继续走商标所有人或授权卖家的途径。
+
+被选中的卖家，凭证要同时满足下面几项。最容易卡住的是数量和买方名称，进货时就按这个标准要发票，比事后补省事得多。
+
+| 审核项 | 官方要求 |
+| --- | --- |
+| 能用的凭证 | 逐项列明的发票、实体店零售小票、中国增值税发票、批发或清仓供应商开的发票 |
+| 不能用的凭证 | 形式发票、订单确认、手写发票、银行流水、付款确认，以及 Amazon、eBay、Alibaba、速卖通这类第三方平台上开的发票 |
+| 日期 | 采购日期在提交日之前 12 个月以内 |
+| 买方 | 公司名或账号所有人姓名，和卖家账号上核验过的一致或极为相近；只写店铺显示名无效，零售小票不要求写买方 |
+| 最低数量 | 单价低于 200 美元要 50 件，200–400 美元要 20 件，高于 400 美元要 10 件；同一品牌的多张发票可以合并计算 |
+| 供应商 | 是正规企业，公司名、网站或地址能核实 |
+| 实物图 | 拍清品牌、型号或货号，能和发票对上；实物图不能代替发票 |
+
+- 价格和数量不能遮挡，遮了会被直接拒绝
+- 发票有错让供应商重开，不要自己改；提交伪造凭证最重会关闭账号
+- 品牌授权通过，只说明你可以卖这个品牌的货，仍然不能随意用品牌方的图片和宣传素材，被投诉时照样要处理
 
 ## 用 TK极光做第一轮筛查
 
@@ -76,6 +96,10 @@ TK极光「扣分违规」按店铺汇总健康分、违规记录和待处理数
 
 ## 常见问题
 
+### 在 1688 或阿里巴巴进的品牌货，发票能申请品牌授权吗？
+
+要看发票是谁开的。美国站的采购凭证要求接受中国供应商开的增值税发票，不接受在 Alibaba、速卖通、Amazon、eBay 这类第三方平台上开的发票。官方举的例子里没有点名 1688，在 1688 进货就直接向供应商要增值税发票。买方名称要和店铺核验过的公司名或账号所有人一致，数量也要达到最低件数。这个途径目前是邀请制试点，不是每家店都能选。
+
 ### 没有写品牌名就一定不侵权吗？
 
 不一定。商品造型、包装、图片、视频、音乐、字体、角色形象和专利也可能涉及权利。
@@ -98,15 +122,16 @@ AI 生成不代表没有风险。用 AI 修改他人的原创商品图，或生�
 
 ## 官方规则出处
 
-以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前以商家后台和原文最新版本为准。
+以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前请以商家后台和原文最新版本为准。
 
-- [Intellectual Property Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=6837901778306818)（TikTok Shop 美国站政策中心，2026-10-09）
+- [Intellectual Property Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=6837901778306818)（TikTok Shop 美国站政策中心，2026-12-03）
 - [How To Avoid Counterfeits, Knockoffs, And Other Trademark Infringement Violations](https://seller-us.tiktok.com/university/essay?knowledge_id=5090656611682090)（TikTok Shop 美国站学习中心，2026-06-24）
 - [Requirements for Brand Authorization](https://seller-us.tiktok.com/university/essay?knowledge_id=2419888845686570)（TikTok Shop 美国站学习中心，2026-10-09）
+- [Requirements for Proof of Purchase](https://seller-us.tiktok.com/university/essay?knowledge_id=1393686689335061)（TikTok Shop 美国站政策中心，2026-12-21）
 - [Requirements to Appeal Intellectual Property Violations](https://seller-us.tiktok.com/university/essay?knowledge_id=2419888845981482)（TikTok Shop 美国站学习中心，2026-10-09）
 - [How to Appeal Intellectual Property Violations](https://seller-uk.tiktok.com/university/essay?knowledge_id=8156363658512161)（TikTok Shop 英国站学习中心，2026-10-21）
 - [Seller Enforcement Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=2380042836166443)（TikTok Shop 美国站政策中心，2026-10-09）
-- [Policy Pulse (October 2026)](https://seller-us.tiktok.com/university/essay?knowledge_id=6747273381791534)（TikTok Shop 美国站政策月报，2026-11-05）
+- [Policy Pulse (November 2026)](https://seller-us.tiktok.com/university/essay?knowledge_id=6747273381791534)（TikTok Shop 美国站政策月报，2026-12-11）
 - [Trademark Search](https://tmsearch.uspto.gov/)（美国专利商标局 USPTO）
 - [TMview](https://www.tmdn.org/tmview/)（欧盟知识产权局联合检索平台）
 - [Global Brand Database](https://branddb.wipo.int/)（世界知识产权组织 WIPO）
@@ -115,8 +140,9 @@ AI 生成不代表没有风险。用 AI 修改他人的原创商品图，或生�
 ## 相关指南
 
 - [TikTok 产品采集工具怎么选？从商品资料整理到合规上架](./tiktok-product-collection-tools.md)
+- [TikTok AHR 是什么意思？账号健康分扣分后有什么影响，12 月调了什么](./tiktok-shop-ahr-account-health-rating.md)
 - [TikTok带货短视频制作：用 AI 完成商品素材到视频的实操流程](./ai-tiktok-short-video-generator.md)
-- [TikTok 产品标题怎么优化？兼顾搜索、可读性与合规的写法](./tiktok-product-title-optimization.md)
+- [TikTok Shop 商品标题怎么优化？写法结构、AI 工具和合规检查](./tiktok-product-title-optimization.md)
 
 ---
 

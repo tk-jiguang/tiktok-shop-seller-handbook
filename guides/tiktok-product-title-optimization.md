@@ -1,10 +1,10 @@
-# TikTok 产品标题怎么优化？兼顾搜索、可读性与合规的写法
+# TikTok Shop 商品标题怎么优化？写法结构、AI 工具和合规检查
 
 > 一个清楚的 TikTok Shop 标题通常按“核心品类 + 关键属性 + 适用对象或场景 + 必要规格”组织。关键词必须与商品真实属性一致，不要机械重复同义词，也不要加入未经授权的品牌、绝对化功效或与页面不一致的价格促销。
 
-- 栏目：TikTok Shop 运营指南 · 商品优化
+- 栏目：运营指南 · 店铺日常运营
 - 作者：TK极光团队
-- 发布：2026-07-18；更新：2026-11-08
+- 发布：2026-07-18；更新：2026-12-23
 - 适合谁看：商品多、标题质量不一致，或希望提高搜索理解和商品页点击质量的 TikTok Shop 卖家。
 - 网页版：https://www.91jiguang.com/guides/tiktok-product-title-optimization
 
@@ -103,15 +103,15 @@ TK极光有两个入口。在 TikTok 商家中心的商品管理页，插件的�
 
 ## 官方规则出处
 
-以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前以商家后台和原文最新版本为准。
+以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前请以商家后台和原文最新版本为准。
 
-- [Product Listing Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=3196690250417921)（TikTok Shop 美国站政策中心，2026-11-06）
+- [Product Listing Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=3196690250417921)（TikTok Shop 美国站政策中心，2026-12-13）
 - [Product Listing: What You Need to Know](https://seller-us.tiktok.com/university/essay?knowledge_id=7073362639816491)（TikTok Shop 美国站学习中心，2026-10-09）
 - [Your Guide to Selecting the Right Product Category](https://seller-us.tiktok.com/university/essay?knowledge_id=8688556508301099)（TikTok Shop 美国站学习中心，2026-06-24）
 - [Listing Optimization Guide - Lite Version](https://seller-uk.tiktok.com/university/essay?knowledge_id=6837882858358529)（TikTok Shop 英国站功能指南，2023-08-05）
 - [Product Opportunities](https://seller-uk.tiktok.com/university/essay?knowledge_id=6708711637288736)（TikTok Shop 英国站功能指南，2025-11-24）
 - [Avoiding Duplicate Listings: Best Practices for Sellers](https://seller-us.tiktok.com/university/essay?knowledge_id=4404650481682190)（TikTok Shop 美国站学习中心，2026-06-26）
-- [[Feature Guide] Seller Analytics | Product Traffic Analysis](https://seller-us.tiktok.com/university/essay?knowledge_id=8090478953219854)（TikTok Shop 美国站功能指南，2026-05-09）
+- [[Feature Guide] Seller Analytics | Product Traffic Analysis](https://seller-us.tiktok.com/university/essay?knowledge_id=8090478953219854)（TikTok Shop 美国站功能指南，2026-12-12）
 
 ## 相关指南
 

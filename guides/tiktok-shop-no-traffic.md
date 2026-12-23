@@ -2,7 +2,7 @@
 
 > 新店没有流量时，不要只盯一个入口。先确认商品处于可售状态，再检查标题主图、价格库存、物流承诺和内容供给。商品机会提报可以作为自然流入口之一，但不代表提交后一定获得曝光，更不能替代商品质量、内容和履约。
 
-- 栏目：TikTok Shop 运营指南 · 新店增长
+- 栏目：运营指南 · 新店起步与合规
 - 作者：TK极光团队
 - 发布：2026-07-18；更新：2026-11-08
 - 适合谁看：TikTok Shop 新店、上新后曝光偏低，或商品长期没有有效访问的卖家。
@@ -110,13 +110,13 @@
 
 ## 官方规则出处
 
-以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前以商家后台和原文最新版本为准。
+以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前请以商家后台和原文最新版本为准。
 
-- [Product Listing Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=3196690250417921)（TikTok Shop 美国站政策中心，2026-11-06）
+- [Product Listing Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=3196690250417921)（TikTok Shop 美国站政策中心，2026-12-13）
 - [Product Listing: What You Need to Know](https://seller-us.tiktok.com/university/essay?knowledge_id=7073362639816491)（TikTok Shop 美国站学习中心，2026-10-09）
 - [Your Guide to Selecting the Right Product Category](https://seller-us.tiktok.com/university/essay?knowledge_id=8688556508301099)（TikTok Shop 美国站学习中心，2026-06-24）
 - [Shop Tab Eligibility Requirements](https://seller-us.tiktok.com/university/essay?knowledge_id=3688464537175863)（TikTok Shop 美国站政策中心，2026-09-24）
-- [[Feature Guide] Seller Analytics | Product Traffic Analysis](https://seller-us.tiktok.com/university/essay?knowledge_id=8090478953219854)（TikTok Shop 美国站功能指南，2026-05-09）
+- [[Feature Guide] Seller Analytics | Product Traffic Analysis](https://seller-us.tiktok.com/university/essay?knowledge_id=8090478953219854)（TikTok Shop 美国站功能指南，2026-12-12）
 - [May 2025 Product Innovation](https://seller-us.tiktok.com/university/essay?knowledge_id=84611377383210)（TikTok Shop 美国站功能更新，2026-05-14）
 - [Product Opportunities](https://seller-uk.tiktok.com/university/essay?knowledge_id=6708711637288736)（TikTok Shop 英国站功能指南，2025-11-24）
 - [Shoppable Video Tools to Create High-Quality Videos](https://seller-us.tiktok.com/university/essay?knowledge_id=4123214779467563)（TikTok Shop 美国站学习中心，2026-05-22）
@@ -126,8 +126,9 @@
 
 ## 相关指南
 
-- [TikTok 商品机会自动提报怎么做？提报插件选择与常见问题排查](./tiktok-product-opportunity-submission.md)
-- [TikTok 产品标题怎么优化？兼顾搜索、可读性与合规的写法](./tiktok-product-title-optimization.md)
+- [TikTok Shop 商品机会批量提报用什么工具或插件？做法、选择与排查](./tiktok-product-opportunity-submission.md)
+- [TikTok 图文带货怎么做？图文挂车的入口、开通条件和 5 到 7 张图的排法](./tiktok-shop-shoppable-carousel-photo-post.md)
+- [TikTok Shop 商品标题怎么优化？写法结构、AI 工具和合规检查](./tiktok-product-title-optimization.md)
 - [TikTok Shop 选品怎么选？用商品机会和市场数据建立选品框架](./tiktok-shop-product-selection.md)
 
 ---

@@ -2,7 +2,7 @@
 
 > TK运营中心是 TK极光的网页版后台，地址 vi.91jiguang.com/tk。你照常用 TK极光插件打开各家店的卖家中心，插件把店铺状态、健康分、违规、差评、保证金和在途资金同步上来，在一个页面里看全部店铺。快到期的申诉、被封店铺、要补缴的保证金和没回的差评会逐条列在「需要你处理」里，侵权商品比对免费。
 
-- 栏目：TikTok Shop 运营指南 · TK运营中心
+- 栏目：运营指南 · TK极光插件与 TK运营中心
 - 作者：TK极光团队
 - 发布：2026-12-10；更新：2026-12-10
 - 适合谁看：同时管多家 TikTok Shop 店铺、怕漏掉申诉期和保证金的卖家和运营团队。
@@ -101,9 +101,11 @@ TK运营中心不登录也能打开，看到的是一套完整的演示数据，
 
 ## 相关指南
 
-- [TikTok Shop 店铺是否侵权？上架前的商标、素材与专利检查](./tiktok-shop-infringement-check.md)
-- [运营 TikTok Shop 店铺需要哪些工具？一套够用的工具清单](./tiktok-shop-operation-tools.md)
-- [TK极光插件更新历史：从 1.0 到 3.3.3，一年 33 次更新都加了什么](./tk-jiguang-plugin-update-history.md)
+- [TikTok Shop 上架前怎么检查商品是否侵权？商标、素材、专利自查清单](./tiktok-shop-infringement-check.md)
+- [TikTok AHR 是什么意思？账号健康分扣分后有什么影响，12 月调了什么](./tiktok-shop-ahr-account-health-rating.md)
+- [TikTok Shop 封店后钱还能提吗？货款冻结多久、保证金怎么退、申诉怎么写](./tiktok-shop-banned-withdrawal-deposit-appeal.md)
+- [TikTok Shop 运营需要哪些工具和插件？一套够用的清单](./tiktok-shop-operation-tools.md)
+- [TK极光插件更新历史：从 1.0 到 3.3.5，一年 34 次更新都加了什么](./tk-jiguang-plugin-update-history.md)
 - [TK极光插件支持哪些浏览器？紫鸟、站斧、AdsPower 等 11 款都能装，还有贴牌版本](./tk-jiguang-plugin-browsers-white-label.md)
 
 ---

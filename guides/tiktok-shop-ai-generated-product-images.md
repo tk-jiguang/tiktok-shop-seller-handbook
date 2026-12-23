@@ -1,10 +1,10 @@
-# TikTok Shop 商品图能用 AI 做吗？官方 AI 内容规则逐条看（2026 年 12 月）
+# TikTok Shop 商品图能用 AI 做吗？官方 AI 内容规则逐条看
 
 > 能用。TikTok Shop 美国站的 AI 内容规则（2026 年 9 月更新）写明，内容不会只因为用了 AI 就被限制或处罚；换背景、调光调色、降噪、转卡通风格、翻译配音、写文案都在允许范围里。底线是不能误导买家：不能用 AI 改商品的尺寸、颜色、材质、形状、数量和功能，平面商品不能做成立体，不能做假效果。完全由 AI 生成或被 AI 大幅修改的视频要标注，可以在画面或描述里写明，也可以发布时打开「AI-generated content」开关。
 
-- 栏目：TikTok Shop 运营指南 · 合规风控
+- 栏目：运营指南 · 新店起步与合规
 - 作者：TK极光团队
-- 发布：2026-12-11；更新：2026-12-11
+- 发布：2026-12-11；更新：2026-12-23
 - 适合谁看：用 AI 做商品主图、详情页图片和带货视频的 TikTok Shop 卖家。
 - 网页版：https://www.91jiguang.com/guides/tiktok-shop-ai-generated-product-images
 
@@ -24,7 +24,7 @@
 - 修图和画质：调光线和颜色、降噪、换背景，只要商品信息没变
 - 翻译、配音和字幕：把脚本和口播翻成多种语言，生成配音和字幕
 - 文案和脚本：用 AI 帮忙写标题、商品描述、直播和短视频脚本，前提是内容真实
-- 商品演示：用虚拟场景、示意图或动画演示用法，尺寸、材质、功能和适配范围要和实物一致
+- 商品演示：用虚拟场景、示意图或动画演示用法，尺寸、材质、功能和适配范围要和实物一致；美妆个护和健康类的短视频例外，见下面「会被重点处理的几种用法」
 
 ![用极光 AI 给商品换场景：商品本身不动，只换背景和光线](https://www.91jiguang.com/guides/tiktok-shop-ai-generated-product-images/scene.webp)
 
@@ -38,7 +38,7 @@
 4. 主体不能换：卖猫玩具不能拿真猫当主图，卖机器狗毛绒玩具不能拿真狗当主图
 5. 数量和套装要对：买家只收到一两件，图上就不能摆一堆；单卖的不能拍成套装，一个 SKU 的图也不能挪给另一个 SKU 用
 6. 属性要对得上：材质属性写的是棉，图和文案就不能说是丝，容量、厚度、长度、适配机型也一样
-7. 不做假效果：静态商品不能做成会动的，不加暗示功能的发光和特效，不展示商品做不到的安装位置和使用环境
+7. 不做假效果：不会动的商品不能不真实地动起来，不加暗示功能的发光和特效，不展示商品做不到的安装位置和使用环境
 
 ![AI 商品图能做和不能做的对照](https://www.91jiguang.com/guides/tiktok-shop-ai-generated-product-images/rules.webp)
 
@@ -63,6 +63,7 @@
 - 冒用他人：用 AI 模仿别人的长相、声音或身份做推荐，或者没有授权就用别人的名字和商标
 - 假专家：用 AI 编造医生、教授、研究机构的形象给保健品、食品、医疗器械背书，官方说这是重点治理对象
 - 吓人的画面：用 AI 生成器官受损、疾病之类的画面来卖保健品
+- 美妆个护和健康类短视频：2026 年 10 月 19 日起，不能用 AI 展示商品效果或使用画面，AI 人物试用、AI 做的前后对比都算，这两类商品的功效要用真人实拍
 
 ## 发布前对照这 5 个问题
 
@@ -92,23 +93,30 @@
 
 官方说明，内容不会只因为打开这个开关就被降权或限制。
 
+### 护肤品、保健品能用 AI 做带货视频吗？
+
+美国站从 2026 年 10 月 19 日起不允许用 AI 展示这两类商品的效果或使用过程，前后对比也不行。功效和用法用真人实拍。用 AI 写脚本、翻译和加字幕，在通用规则的允许用法里，说到的功效要和商品详情页一致。
+
 ### 这些规则适用哪个站点？
 
-本文依据的是 TikTok Shop 美国站政策中心的两份规则，分别在 2026 年 9 月 2 日和 9 月 24 日更新。其他站点以当地学习中心为准。
+本文依据的是 TikTok Shop 美国站的规则：政策中心两份 AI 内容规则分别在 2026 年 9 月 2 日和 9 月 24 日更新，美妆个护和健康类的两份 AI 内容指南分别在 11 月 5 日和 10 月 16 日更新。其他站点以当地学习中心为准。
 
 ## 官方规则出处
 
-以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前以商家后台和原文最新版本为准。
+以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前请以商家后台和原文最新版本为准。
 
 - [AI-Generated Content Restrictions and Requirements](https://seller-us.tiktok.com/university/essay?knowledge_id=491489038501663)（TikTok Shop 美国站政策中心，2026-09-02）
 - [AI-Generated Content Restrictions and Requirements for Product Listings Images](https://seller-us.tiktok.com/university/essay?knowledge_id=5892224899909383)（TikTok Shop 美国站政策中心，2026-09-24）
+- [美容与个人护理AI生成内容最佳实践与常见问题解答（美国)](https://seller.tiktokglobalshop.com/university/essay?knowledge_id=4788819371886337&default_language=zh-CN)（TikTok Shop 跨境学习中心 · 美国，2026-11-05）
+- [健康AI生成内容指南与常见问题解答（美国）](https://seller.tiktokglobalshop.com/university/essay?knowledge_id=4758415289550644&default_language=zh-CN)（TikTok Shop 跨境学习中心 · 美国，2026-10-16）
 
 ## 相关指南
 
+- [AI 带货视频会被限流吗？AI 配音、静态画面、数字人在 TikTok Shop 各是什么规则](./tiktok-shop-ai-video-voice-still-frame-avatar-rules.md)
 - [AI生成商品图怎么做？从参考图、提示词到电商场景图的实操指南](./ai-product-image-generator.md)
-- [TikTok Shop 店铺是否侵权？上架前的商标、素材与专利检查](./tiktok-shop-infringement-check.md)
+- [TikTok Shop 上架前怎么检查商品是否侵权？商标、素材、专利自查清单](./tiktok-shop-infringement-check.md)
 - [TikTok带货短视频制作：用 AI 完成商品素材到视频的实操流程](./ai-tiktok-short-video-generator.md)
-- [Nano Banana 3 国内怎么用？8K 商品图多少钱、能做什么（2026 年 12 月）](./nano-banana-3-guide.md)
+- [Nano Banana 3 国内怎么用？8K 商品图多少钱、能做什么](./nano-banana-3-guide.md)
 
 ---
 

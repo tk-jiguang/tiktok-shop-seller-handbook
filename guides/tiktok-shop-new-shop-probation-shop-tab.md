@@ -1,10 +1,10 @@
-# TikTok Shop 新店考核期怎么过？每天限多少单、Shop Tab 首页推荐有哪些要求（2026 年 12 月）
+# TikTok Shop 新店考核期怎么过？每天限多少单、Shop Tab 推荐要求
 
 > TikTok Shop 美国站所有新店都会进新店考核期（New Shop Probation），这不是处罚。Beginner 每天最多 50 单、上架 100 个商品，Standard 为 100 单、200 个，Premium 为 200 单、1,000 个，升到 Pro 就不再受考核期订单上限限制；没有固定时长，持续达标通常就升级。审核期间每日订单上限可能临时降到 5 单，不一定代表违规。另外，粗俗、低俗、让人不适的商品和内容不会出现在 Shop Tab 首页和推荐里，但买家主动搜索仍可能搜到。
 
-- 栏目：TikTok Shop 运营指南 · 新店增长
+- 栏目：运营指南 · 新店起步与合规
 - 作者：TK极光团队
-- 发布：2026-12-11；更新：2026-12-11
+- 发布：2026-12-11；更新：2026-12-23
 - 适合谁看：刚在 TikTok Shop 美国站开店，或商品能搜到但首页推荐很少的卖家。
 - 网页版：https://www.91jiguang.com/guides/tiktok-shop-new-shop-probation-shop-tab
 
@@ -89,7 +89,7 @@ Shop Tab 是 TikTok Shop 面向买家的商城首页，推荐流会主动把商�
 
 ## 官方规则出处
 
-以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前以商家后台和原文最新版本为准。
+以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前请以商家后台和原文最新版本为准。
 
 - [New Shop Probation Program Requirements](https://seller-us.tiktok.com/university/essay?knowledge_id=3238037484062465)（TikTok Shop 美国站政策中心，2026-08-10）
 - [Shop Tab Eligibility Requirements](https://seller-us.tiktok.com/university/essay?knowledge_id=3688464537175863)（TikTok Shop 美国站政策中心，2026-09-24）
@@ -97,8 +97,9 @@ Shop Tab 是 TikTok Shop 面向买家的商城首页，推荐流会主动把商�
 ## 相关指南
 
 - [TikTok Shop 新店没有流量怎么办？从商品机会到内容的排查清单](./tiktok-shop-no-traffic.md)
+- [TikTok Shop 美区保证金上调：直邮店涨到 3000 美元，谁要补、哪天截止、怎么退](./tiktok-shop-us-direct-shipping-deposit-3000.md)
 - [TikTok Shop 多店铺怎么管？TK运营中心把违规、健康分、保证金和回款放进一个后台](./tk-operations-center-multi-shop.md)
-- [TikTok Shop 商品图能用 AI 做吗？官方 AI 内容规则逐条看（2026 年 12 月）](./tiktok-shop-ai-generated-product-images.md)
+- [TikTok Shop 商品图能用 AI 做吗？官方 AI 内容规则逐条看](./tiktok-shop-ai-generated-product-images.md)
 - [AI生成商品图怎么做？从参考图、提示词到电商场景图的实操指南](./ai-product-image-generator.md)
 
 ---

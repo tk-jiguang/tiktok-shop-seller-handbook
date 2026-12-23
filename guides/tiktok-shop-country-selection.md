@@ -1,10 +1,10 @@
 # TikTok Shop 适合做什么国家？用需求、利润和履约选择市场
 
-> 没有一个国家适合所有卖家。应先排除不满足主体、税务、类目或物流准入的市场，再比较目标用户需求、内容语言能力、竞争、客单价、退货与履约成本。最适合的市场，是团队能长期合规经营且单位经济模型成立的市场。
+> 没有一个国家适合所有卖家。应先排除不满足主体、税务、类目或物流准入的市场，再比较目标用户需求、内容语言能力、竞争、客单价、退货与履约成本。最适合的市场，是团队能长期合规经营且单位经济模型成立的市场。2027 年还会新开三个站点：韩国计划 3 月上线，澳大利亚和加拿大都是上半年。
 
-- 栏目：TikTok Shop 运营指南 · 市场选择
+- 栏目：运营指南 · 选品与货源
 - 作者：TK极光团队
-- 发布：2026-07-18；更新：2026-11-08
+- 发布：2026-07-18；更新：2026-12-23
 - 适合谁看：准备开设第一家 TikTok Shop、从一个市场扩展到多国，或重新评估亏损站点的卖家。
 - 网页版：https://www.91jiguang.com/guides/tiktok-shop-country-selection
 
@@ -26,6 +26,23 @@
 - 目标类目是否开放，是否需要认证或当地责任人
 - 税务、EPR、标签、隐私和消费者保护责任
 - 仓储、跨境物流、退换货和客服是否可执行
+
+## 2027 年要新开的站点：韩国、澳大利亚、加拿大
+
+2026 年 12 月，TikTok 先后公布了三个新市场的开站时间，见下表。澳大利亚和加拿大来自 TikTok 官方新闻稿；韩国来自 TikTok 韩国 12 月 10 日的媒体日，韩国先驱报和《金融新闻》的报道一致。
+
+澳大利亚和加拿大的两篇新闻稿讲的都是本地商家和创作者，没有写卖家怎么入驻、哪些类目开放、跨境卖家能不能进。现在能做的是准备，先别为它们备货。
+
+| 站点 | 公布的时间 | 什么时候公布的 |
+| --- | --- | --- |
+| 韩国 | 2027 年 3 月 | 2026 年 12 月 10 日 |
+| 澳大利亚 | 2027 年上半年 | 2026 年 12 月 1 日 |
+| 加拿大 | 2027 年上半年 | 2026 年 12 月 9 日 |
+
+- 已经在做美国站、英国站的团队，可以先拿英文商品信息和视频素材改出澳大利亚站的版本；加拿大有英语、法语两种官方语言，商品信息要不要法语，等平台公布当地规则再定
+- 韩国站要韩语商品信息、韩语内容和当地时区的客服，先确认团队里有没有人能把关
+- 先查当地的产品认证、标签和税务要求，这些和平台哪天开站无关
+- 等当地 Seller Center 开放注册，再按官方页面核对主体和类目要求
 
 ## 欧洲市场要多准备三件事
 
@@ -71,6 +88,10 @@ TikTok Shop 的经营不仅是上架商品，还依赖本地化内容、达人�
 
 没有统一答案。应选择主体与类目可进入、语言内容能覆盖、物流售后可执行且保守利润为正的市场。
 
+### TikTok Shop 2027 年会开哪些新国家？
+
+已经公布的有三个：韩国计划 2027 年 3 月上线，澳大利亚和加拿大都是 2027 年上半年。官方新闻稿还没有写卖家入驻条件，以当地 Seller Center 开放后的说明为准。
+
 ### 可以同时开很多国家测试吗？
 
 可以，但会增加库存、内容、税务和售后复杂度。小团队通常先验证一个市场的完整闭环，再复制更稳。
@@ -89,23 +110,29 @@ TikTok Shop 的经营不仅是上架商品，还依赖本地化内容、达人�
 
 ## 官方规则出处
 
-以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前以商家后台和原文最新版本为准。
+以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前请以商家后台和原文最新版本为准。
 
 - [TikTok Shop Expands Across Europe](https://newsroom.tiktok.com/tiktok-shop-expands-across-europe?lang=en-150)（TikTok Newsroom，2026-05-28）
+- [TikTok Shop announced for 2027 on TikTok LIVE celebrating Aussie retail with over 100 businesses and creators](https://newsroom.tiktok.com/tiktok-shop-announced-for-2027?lang=en-AU)（TikTok Newsroom（澳大利亚），2026-12-01）
+- [TikTok Shop is coming to Canada in the first half of 2027](https://newsroom.tiktok.com/tiktok-shop-expanding-to-canada-in-2027?lang=en-CA)（TikTok Newsroom（加拿大），2026-12-09）
+- [TikTok Shop finally coming to Korea in March](https://www.koreaherald.com/article/10965688)（韩国先驱报，报道 TikTok 韩国媒体日，2026-12-10）
+- ['틱톡샵' 내년 3월 韓 출시…네이버·쿠팡과 경쟁 신호탄](https://www.fnnews.com/news/202612101614371852)（韩国《金融新闻》，报道 TikTok 韩国媒体日，2026-12-10）
 - [Registering for TikTok Shop](https://seller-us.tiktok.com/university/essay?knowledge_id=3396404588660481)（TikTok Shop 美国站学习中心，2025-07-21）
 - [New Shop Probation Program Requirements](https://seller-us.tiktok.com/university/essay?knowledge_id=3238037484062465)（TikTok Shop 美国站政策中心，2026-08-10）
 - [Sell Across Europe](https://seller.tiktokglobalshop.com/university/essay?knowledge_id=3535895299213076&default_language=zh-CN)（TikTok Shop 学习中心（欧洲），2026-11-13）
-- [General Product Safety Regulation (GPSR)](https://seller-de.tiktok.com/university/essay?knowledge_id=738740110133012&default_language=en-GB)（TikTok Shop 欧盟站学习中心，2026-12-07）
+- [General Product Safety Regulation (GPSR)](https://seller-de.tiktok.com/university/essay?knowledge_id=738740110133012&default_language=en-GB)（TikTok Shop 欧盟站学习中心，2026-12-11）
 - [Introduction to Extended Producer Responsibility (EPR)](https://seller-it.tiktok.com/university/essay?knowledge_id=747565906249492&default_language=en-GB)（TikTok Shop 欧盟站学习中心，2026-10-12）
-- [FBT Rate Card & Frequently Asked Questions](https://seller-us.tiktok.com/university/essay?knowledge_id=3507056320268087)（TikTok Shop 美国站学习中心，2026-10-27）
-- [Policy Pulse (October 2026)](https://seller-us.tiktok.com/university/essay?knowledge_id=6747273381791534)（TikTok Shop 美国站政策月报，2026-11-05）
-- [Product Listing Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=3196690250417921)（TikTok Shop 美国站政策中心，2026-11-06）
+- [FBT Rate Card & Frequently Asked Questions](https://seller-us.tiktok.com/university/essay?knowledge_id=3507056320268087)（TikTok Shop 美国站学习中心，2026-12-11）
+- [Policy Pulse (November 2026)](https://seller-us.tiktok.com/university/essay?knowledge_id=6747273381791534)（TikTok Shop 美国站政策月报，2026-12-11）
+- [Product Listing Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=3196690250417921)（TikTok Shop 美国站政策中心，2026-12-13）
 - [Access Management on Seller Center](https://seller-us.tiktok.com/university/essay?knowledge_id=3005954397357832)（TikTok Shop 美国站功能指南，2026-05-26）
 
 ## 相关指南
 
 - [TikTok Shop 选品怎么选？用商品机会和市场数据建立选品框架](./tiktok-shop-product-selection.md)
-- [运营 TikTok Shop 店铺需要哪些工具？一套够用的工具清单](./tiktok-shop-operation-tools.md)
+- [TikTok Shop 美区保证金上调：直邮店涨到 3000 美元，谁要补、哪天截止、怎么退](./tiktok-shop-us-direct-shipping-deposit-3000.md)
+- [TikTok Shop 欧洲站 GPSR、EPR 要准备什么？12 月 21 日起欧盟负责人要交授权证明](./tiktok-shop-eu-gpsr-epr.md)
+- [TikTok Shop 运营需要哪些工具和插件？一套够用的清单](./tiktok-shop-operation-tools.md)
 - [如何通过 AI 运营 TikTok Shop 店铺？适合自动化与必须人工做的事](./ai-tiktok-shop-operations.md)
 
 ---

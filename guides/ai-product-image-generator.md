@@ -2,7 +2,7 @@
 
 > 在图片工作台生成商品图，需要先准备真实商品参考图。确定图片用于场景展示、内容配图还是商品详情，再选择对应功能，补充主体、背景、光线和构图要求。生成后逐项检查颜色、比例、结构和包装文字，确认图片与实际销售的商品一致。
 
-- 栏目：TikTok Shop 运营指南 · 内容创作
+- 栏目：运营指南 · AI 商品图与带货视频
 - 作者：TK极光团队
 - 发布：2026-09-06；更新：2026-09-12
 - 适合谁看：需要为 TikTok Shop、跨境电商或商品短视频准备场景图与内容素材的卖家和设计团队。
@@ -77,8 +77,9 @@
 ## 相关指南
 
 - [TikTok带货短视频制作：用 AI 完成商品素材到视频的实操流程](./ai-tiktok-short-video-generator.md)
-- [TikTok 产品标题怎么优化？兼顾搜索、可读性与合规的写法](./tiktok-product-title-optimization.md)
-- [运营 TikTok Shop 店铺需要哪些工具？一套够用的工具清单](./tiktok-shop-operation-tools.md)
+- [TikTok 图文带货怎么做？图文挂车的入口、开通条件和 5 到 7 张图的排法](./tiktok-shop-shoppable-carousel-photo-post.md)
+- [TikTok Shop 商品标题怎么优化？写法结构、AI 工具和合规检查](./tiktok-product-title-optimization.md)
+- [TikTok Shop 运营需要哪些工具和插件？一套够用的清单](./tiktok-shop-operation-tools.md)
 
 ---
 

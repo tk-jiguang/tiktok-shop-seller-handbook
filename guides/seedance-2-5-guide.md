@@ -1,10 +1,10 @@
-# Seedance 2.5 国内怎么用？30 秒带货视频多少钱，三个版本怎么选（2026 年 12 月）
+# Seedance 2.5 国内怎么用？30 秒带货视频多少钱，版本怎么选
 
 > Seedance 2.5 是字节的视频生成模型，单条最长 30 秒。极光 AI 提供按秒计费（480P/720P/1080P）、按次计费（720P，5–17 秒都是 9.5 积分）和 Flash（更快更便宜）三个版本，都能用真人照片做参考。最便宜的是 Flash 480P，5 秒 1.5 积分（约 ¥1.5），生成失败自动退积分。
 
-- 栏目：TikTok Shop 运营指南 · AI 模型
+- 栏目：运营指南 · AI 模型价格与 API
 - 作者：TK极光团队
-- 发布：2026-12-11；更新：2026-12-13
+- 发布：2026-12-11；更新：2026-12-23
 - 适合谁看：要批量做 TikTok 带货短视频、需要真人出镜或照着爆款拍的卖家和内容团队。
 - 网页版：https://www.91jiguang.com/guides/seedance-2-5-guide
 
@@ -30,7 +30,9 @@
 
 720P 做到 15 秒，按次（9.5 积分）就比按秒（9.75 积分）便宜了，时长越长差得越多，30 秒差 3.25 积分。表里只列了常用时长，5 到 30 秒每一秒都能选。
 
-按「体验档」¥30 = 30 积分算，1 积分就是 1 元。下表是 2026 年 12 月 13 日的价格，最新以 vi.91jiguang.com/model-pricing 为准。
+另外还有每条一口价的特价版，5–30 秒都是 5.5 积分，适合批量试脚本。折合每秒的价格、做 100 条的总价和接口示例，见 Seedance 2.5 API 价格。
+
+按「体验档」¥30 = 30 积分算，1 积分就是 1 元。下表是 2026 年 12 月 23 日的价格，最新以 vi.91jiguang.com/model-pricing 为准。
 
 | 时长 | 按秒 480P | 按秒 720P | 按秒 1080P | 按次 720P | Flash 480P | Flash 720P |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -80,14 +82,15 @@ Seedance2.5 Flash 480P，5 秒 1.5 积分（约 ¥1.5）。
 
 ### 能用 API 调用吗？
 
-能。开放接口和 MCP 里的模型 ID 分别是 seedance-2.5、seedance-2.5-per-task 和 seedance-2.5-flash。
+能。开放接口和 MCP 里的模型 ID 分别是 seedance-2.5、seedance-2.5-per-task 和 seedance-2.5-flash，特价版是 seedance-2.5-2。
 
 ## 相关指南
 
-- [HappyWan 是什么？阿里新视频模型国内怎么用，45 秒带货视频多少钱（2026 年 12 月）](./happywan-video-model-guide.md)
-- [Muse 视频模型国内怎么用？自带台词和环境音，最长 60 秒（2026 年 12 月）](./muse-video-model-guide.md)
+- [Seedance 2.5 API 多少钱？按秒、按次、Flash、特价版怎么算（2026 年 12 月）](./seedance-2-5-api-price.md)
+- [HappyWan 是什么？国内怎么用，45 秒带货视频多少钱](./happywan-video-model-guide.md)
+- [Muse 2.0（Meta Muse Video 2）国内怎么用？10 秒带台词的视频 1 积分](./muse-video-model-guide.md)
 - [TikTok带货短视频制作：用 AI 完成商品素材到视频的实操流程](./ai-tiktok-short-video-generator.md)
-- [TikTok 带货视频和商品图用什么 AI 做？极光 AI 创作平台功能和价格（2026 年 12 月）](./jiguang-ai-creation-platform.md)
+- [TikTok 带货视频和商品图用什么 AI 做？极光 AI 功能和价格](./jiguang-ai-creation-platform.md)
 
 ---
 

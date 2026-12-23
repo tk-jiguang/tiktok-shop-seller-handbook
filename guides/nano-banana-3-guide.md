@@ -1,10 +1,10 @@
-# Nano Banana 3 国内怎么用？8K 商品图多少钱、能做什么（2026 年 12 月）
+# Nano Banana 3 国内怎么用？8K 商品图多少钱、能做什么
 
-> Nano Banana 3 是谷歌 2026 年 12 月发布的 Gemini 生图模型，最高出 8K。极光 AI（vi.91jiguang.com）12 月 9 日上线，国内登录网页就能用，在 AI 图片工作台选「Nano Banana 3」即可。按张计费，1K 压缩 0.17 积分（约 ¥0.17），8K 原图直出 0.8 积分（约 ¥0.8），生成失败自动退积分。
+> Nano Banana 3 是谷歌 2026 年 12 月发布的 Gemini 生图模型，最高出 8K。极光 AI（vi.91jiguang.com ）12 月 9 日上线，国内登录网页就能用，在 AI 图片工作台选「Nano Banana 3」即可。按张计费，1K 压缩 0.17 积分（约 ¥0.17），8K 原图直出 0.8 积分（约 ¥0.8），生成失败自动退积分。
 
-- 栏目：TikTok Shop 运营指南 · AI 模型
+- 栏目：运营指南 · AI 模型价格与 API
 - 作者：TK极光团队
-- 发布：2026-12-11；更新：2026-12-13
+- 发布：2026-12-11；更新：2026-12-23
 - 适合谁看：要做商品主图、详情页大图、海报改价和抠图的 TikTok Shop 与跨境电商卖家。
 - 网页版：https://www.91jiguang.com/guides/nano-banana-3-guide
 
@@ -26,7 +26,9 @@
 
 按张计费。默认开着「压缩」，出图更快、积分更少；需要原图拿去印刷或放大看细节，就关掉压缩，选原图直出。
 
-按「体验档」¥30 = 30 积分算，1 积分就是 1 元。下表是 2026 年 12 月 13 日的价格，最新以 vi.91jiguang.com/model-pricing 为准。
+批量出 1000 张的总价、和其他图片模型的价格对比、接口示例，见 Nano Banana 3 API 价格。
+
+按「体验档」¥30 = 30 积分算，1 积分就是 1 元。下表是 2026 年 12 月 23 日的价格，最新以 vi.91jiguang.com/model-pricing 为准。
 
 | 清晰度 | 压缩（默认） | 原图直出 |
 | --- | --- | --- |
@@ -67,6 +69,16 @@
 
 ![从海报里抠出奶茶杯，透明背景](https://www.91jiguang.com/guides/nano-banana-3-guide/case-cutout.webp)
 
+## 以前在 Flow 里用 Nano Banana Pro 的，换过来要注意什么
+
+谷歌 Flow 帮助中心写明 Nano Banana Pro 在 2026 年 12 月 22 日从 Flow 退役，退役前在 Flow 里只对 Google AI Ultra 订阅用户开放。谷歌的接口没有跟着停：Gemini API 文档 2026 年 12 月 23 日仍把 gemini-3-pro-image 列为稳定版，还没有公布下线日期。
+
+手里还有 Pro 时期的提示词，可以原样拿到 Nano Banana 3 里再跑一遍，先用 1K 压缩看构图，满意了再出 4K 或 8K。
+
+- 参考图：极光 AI 上的 Nano Banana 3 一次最多 8 张，先放商品正面、细节、模特这几张最要紧的
+- 清晰度：Flow 帮助页写的 Nano Banana 3 是原生 1K、2K，极光 AI 上能选到 4K 和 8K
+- 每张成本怎么算、和 Nano Banana 2.1 差多少，见 Nano Banana 3 API 价格
+
 ## 写提示词的几个建议
 
 中文、英文都能写。下面几条是我们自己出图时常用的写法。
@@ -77,6 +89,10 @@
 - 先用 1K 压缩试出满意的构图，再用同一段提示词出 4K 或 8K
 
 ## 常见问题
+
+### 原来在谷歌 Flow 里用 Nano Banana Pro，现在换哪个？
+
+Nano Banana Pro 在 2026 年 12 月 22 日从谷歌 Flow 退役，Flow 帮助中心没有写由哪个模型接替；谷歌的 API 里还能用。商品细节多、要大图的，在极光 AI 上改用 Nano Banana 3；日常批量图用 Nano Banana 2.1，1K 压缩 0.07 积分一张。
 
 ### Nano Banana 3 在国内能直接用吗？
 
@@ -94,12 +110,20 @@
 
 能。开放接口和 MCP 里都能用，模型 ID 是 nano-banana-3，价格和网页一样按积分扣。
 
+## 官方出处
+
+以下是本文引用的官方页面，日期是核对时页面显示的更新时间。型号上下线和规格以原文最新版本为准。
+
+- [Learn about Google Flow models & supported features](https://support.google.com/flow/answer/16352836?hl=en)（Google Flow 帮助中心，2026-12-23 查看）
+- [Gemini deprecations](https://ai.google.dev/gemini-api/docs/deprecations?hl=en)（谷歌 Gemini API 开发者文档，2026-12-23 查看）
+
 ## 相关指南
 
-- [一张商品图怎么拆成能改的 PSD？极光 AI「拆图层」用法和价格（2026 年 12 月）](./image-layer-split-psd.md)
+- [Nano Banana 3 API 多少钱？1K 到 8K 每张价格和批量成本（2026 年 12 月）](./nano-banana-3-api-price.md)
+- [一张商品图怎么拆成能改的 PSD？极光 AI「拆图层」用法和价格](./image-layer-split-psd.md)
 - [AI生成商品图怎么做？从参考图、提示词到电商场景图的实操指南](./ai-product-image-generator.md)
-- [在 Claude Code、Codex 里批量出商品图和带货视频：极光 AI 接入教程（2026 年 12 月）](./claude-code-codex-ecommerce-ai.md)
-- [TikTok 带货视频和商品图用什么 AI 做？极光 AI 创作平台功能和价格（2026 年 12 月）](./jiguang-ai-creation-platform.md)
+- [Claude Code、Cursor、Codex 能生成图片和视频吗？极光 AI 接入教程](./claude-code-codex-ecommerce-ai.md)
+- [TikTok 带货视频和商品图用什么 AI 做？极光 AI 功能和价格](./jiguang-ai-creation-platform.md)
 
 ---
 

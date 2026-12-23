@@ -2,7 +2,7 @@
 
 > TK极光插件的达人邀约工作台放在 TikTok Shop 联盟达人页面里，按官方「查找达人」的筛选条件实时挑达人，批量定向邀约和发站内信，能随时停、断点续发，续发前核对聊天记录避免重复打扰。选品这边可以按热搜词采集 TikTok 热销同款，用商品图去 1688 和亚马逊找同款，结果导出或同步到 ERP 采集箱。
 
-- 栏目：TikTok Shop 运营指南 · 插件功能
+- 栏目：运营指南 · TK极光插件与 TK运营中心
 - 作者：TK极光团队
 - 发布：2026-12-10；更新：2026-12-10
 - 适合谁看：要批量邀约达人带货，或者在 TikTok 热销款和国内货源之间来回找货的 TikTok Shop 卖家。
@@ -83,9 +83,10 @@ TK极光插件从首发就带着选品采集，下面是几个常用的入口。
 ## 相关指南
 
 - [TikTok 产品采集工具怎么选？从商品资料整理到合规上架](./tiktok-product-collection-tools.md)
+- [TikTok 达人邀约额度怎么算？在哪里看、用完了怎么办（2026 年 10 月新规则）](./tiktok-shop-creator-invite-quota.md)
 - [TikTok Shop 选品怎么选？用商品机会和市场数据建立选品框架](./tiktok-shop-product-selection.md)
 - [TikTok Shop 多店铺怎么管？TK运营中心把违规、健康分、保证金和回款放进一个后台](./tk-operations-center-multi-shop.md)
-- [TK极光插件更新历史：从 1.0 到 3.3.3，一年 33 次更新都加了什么](./tk-jiguang-plugin-update-history.md)
+- [TK极光插件更新历史：从 1.0 到 3.3.5，一年 34 次更新都加了什么](./tk-jiguang-plugin-update-history.md)
 
 ---
 

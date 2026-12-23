@@ -2,7 +2,7 @@
 
 > 选品不能只看销量榜。先确认目标用户和使用场景，再同时评估内容可演示性、价格带、竞争密度、毛利、物流和合规风险。商品机会和公开市场数据用于观察需求与竞争，不是抢走别人的流量，也不能复制受保护的图片、标题或品牌素材。
 
-- 栏目：TikTok Shop 运营指南 · 选品方法
+- 栏目：运营指南 · 选品与货源
 - 作者：TK极光团队
 - 发布：2026-07-18；更新：2026-11-08
 - 适合谁看：准备进入 TikTok Shop 新类目、搭建独立站选品池或需要批量筛选候选商品的团队。
@@ -96,12 +96,12 @@ TK极光可以帮助整理候选商品、商品机会和公开市场数据，并
 
 ## 官方规则出处
 
-以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前以商家后台和原文最新版本为准。
+以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前请以商家后台和原文最新版本为准。
 
 - [Prohibited Products Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=1399532709988097)（TikTok Shop 美国站政策中心，2026-11-06）
 - [Restricted Products Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=3238037484275457)（TikTok Shop 美国站政策中心，2026-11-04）
-- [Product Listing Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=3196690250417921)（TikTok Shop 美国站政策中心，2026-11-06）
-- [Intellectual Property Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=6837901778306818)（TikTok Shop 美国站政策中心，2026-10-09）
+- [Product Listing Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=3196690250417921)（TikTok Shop 美国站政策中心，2026-12-13）
+- [Intellectual Property Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=6837901778306818)（TikTok Shop 美国站政策中心，2026-12-03）
 - [Fair Pricing Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=8519326693148462)（TikTok Shop 美国站政策中心，2026-11-04）
 - [Product Opportunities](https://seller-uk.tiktok.com/university/essay?knowledge_id=6708711637288736)（TikTok Shop 英国站功能指南，2025-11-24）
 - [May 2025 Product Innovation](https://seller-us.tiktok.com/university/essay?knowledge_id=84611377383210)（TikTok Shop 美国站功能更新，2026-05-14）
@@ -111,6 +111,7 @@ TK极光可以帮助整理候选商品、商品机会和公开市场数据，并
 ## 相关指南
 
 - [TikTok Shop 新店没有流量怎么办？从商品机会到内容的排查清单](./tiktok-shop-no-traffic.md)
+- [TikTok 爆品怎么找 1688 货源？「潜力白牌」和「国内有货」用法](./tiktok-white-label-1688-sourcing.md)
 - [TikTok Shop 适合做什么国家？用需求、利润和履约选择市场](./tiktok-shop-country-selection.md)
 - [TikTok 产品采集工具怎么选？从商品资料整理到合规上架](./tiktok-product-collection-tools.md)
 

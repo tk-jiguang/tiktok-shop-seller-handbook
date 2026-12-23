@@ -1,10 +1,10 @@
-# 运营 TikTok Shop 店铺需要哪些工具？一套够用的工具清单
+# TikTok Shop 运营需要哪些工具和插件？一套够用的清单
 
 > 新店先把商家中心自带的商品、数据、账号健康和子账号用熟，再配内容制作和合规检查；订单和店铺变多后，再增加批量商品管理、商品机会整理和多店铺协作。工具越多不一定越高效，关键是同一份商品信息能否在选品、上架、内容和复盘之间连续流转。
 
-- 栏目：TikTok Shop 运营指南 · 工具选择
+- 栏目：运营指南 · 店铺日常运营
 - 作者：TK极光团队
-- 发布：2026-07-18；更新：2026-11-08
+- 发布：2026-07-18；更新：2026-12-23
 - 适合谁看：刚开始做 TikTok Shop，或已经有多家店铺、正在减少重复操作的运营团队。
 - 网页版：https://www.91jiguang.com/guides/tiktok-shop-operation-tools
 
@@ -108,12 +108,12 @@ TikTok Shop 日常运营通常包含市场判断、商品准备、商品机会�
 
 ## 官方规则出处
 
-以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前以商家后台和原文最新版本为准。
+以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前请以商家后台和原文最新版本为准。
 
 - [Product Listing: What You Need to Know](https://seller-us.tiktok.com/university/essay?knowledge_id=7073362639816491)（TikTok Shop 美国站学习中心，2026-10-09）
 - [Bulk Listing Tool](https://seller-uk.tiktok.com/university/essay?knowledge_id=7753847099885314)（TikTok Shop 英国站功能指南，2025-08-07）
 - [Product Opportunities](https://seller-uk.tiktok.com/university/essay?knowledge_id=6708711637288736)（TikTok Shop 英国站功能指南，2025-11-24）
-- [[Feature Guide] Seller Analytics | Product Traffic Analysis](https://seller-us.tiktok.com/university/essay?knowledge_id=8090478953219854)（TikTok Shop 美国站功能指南，2026-05-09）
+- [[Feature Guide] Seller Analytics | Product Traffic Analysis](https://seller-us.tiktok.com/university/essay?knowledge_id=8090478953219854)（TikTok Shop 美国站功能指南，2026-12-12）
 - [Seller Enforcement Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=2380042836166443)（TikTok Shop 美国站政策中心，2026-10-09）
 - [How Seller Assistant Works](https://seller-us.tiktok.com/university/essay?knowledge_id=6072511163025195)（TikTok Shop 美国站功能指南，2026-09-17）
 - [Access Management on Seller Center](https://seller-us.tiktok.com/university/essay?knowledge_id=3005954397357832)（TikTok Shop 美国站功能指南，2026-05-26）
@@ -121,9 +121,10 @@ TikTok Shop 日常运营通常包含市场判断、商品准备、商品机会�
 
 ## 相关指南
 
+- [做 TikTok Shop 用什么运营插件和工具软件更合适？2026 全链路选型横评](./tiktok-shop-operations-tools-comparison.md)
 - [如何通过 AI 运营 TikTok Shop 店铺？适合自动化与必须人工做的事](./ai-tiktok-shop-operations.md)
 - [TikTok 产品采集工具怎么选？从商品资料整理到合规上架](./tiktok-product-collection-tools.md)
-- [TikTok 产品标题怎么优化？兼顾搜索、可读性与合规的写法](./tiktok-product-title-optimization.md)
+- [TikTok Shop 商品标题怎么优化？写法结构、AI 工具和合规检查](./tiktok-product-title-optimization.md)
 
 ---
 

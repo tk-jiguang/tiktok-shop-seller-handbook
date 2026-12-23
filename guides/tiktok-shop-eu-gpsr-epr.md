@@ -2,9 +2,9 @@
 
 > GPSR 要求在欧盟销售的大部分非食品消费品准备 4 类信息：欧盟境内的负责人（RP）、制造商信息、产品标识和当地语言的警示信息，在上架时填进「产品合规」，并印在商品、包装或随附文件上。2026 年 12 月 21 日起，新增或修改负责人信息时要上传授权文件或合同。EPR 要按国家、按品类拿注册号，在资质中心提交，并申报销量、缴环保费；注册号不能跨国通用。法国、意大利、西班牙没交有效注册号的 EPR 品类会被自动加入平台代缴，按订单金额乘以费率从结算里扣。
 
-- 栏目：TikTok Shop 运营指南 · 合规风控
+- 栏目：运营指南 · 新店起步与合规
 - 作者：TK极光团队
-- 发布：2026-12-11；更新：2026-12-11
+- 发布：2026-12-11；更新：2026-12-23
 - 适合谁看：在 TikTok Shop 欧洲站上架商品，或准备从一个欧洲国家开到多国的卖家。
 - 网页版：https://www.91jiguang.com/guides/tiktok-shop-eu-gpsr-epr
 
@@ -42,7 +42,7 @@ TikTok Shop 在欧洲已经开了 13 个国家：德国、法国、意大利、�
 
 ## 12 月 21 日起：负责人要交授权证明
 
-TikTok Shop 欧盟学习中心 12 月 7 日更新的 GPSR 指南写明：从 2026 年 12 月 21 日起，新增或修改负责人信息时，要上传授权文件或合同，证明你和负责人之间确实有合作关系。平台会检查信息和文件是否完整、有效、前后一致；缺信息、过期、对不上或看不清的文件，审核时可能被拒。
+TikTok Shop 欧盟学习中心的 GPSR 指南（12 月 11 日更新）写明：从 2026 年 12 月 21 日起，新增或修改负责人信息时，要上传授权文件或合同，证明你和负责人之间确实有合作关系。平台会检查信息和文件是否完整、有效、前后一致；缺信息、过期、对不上或看不清的文件，审核时可能被拒。
 
 不符合 GPSR 的商品可能被拒绝上架、限制或下架，官方列的情况包括：制造商或负责人信息缺失或无效，负责人已不再提供服务，产品标识缺失或和商品对不上，缺少警示信息，以及后台信息和实物、包装、标签、证明文件不一致。
 
@@ -117,23 +117,23 @@ EPR（生产者责任延伸）要求生产者为商品报废后的回收和处�
 
 ### 这篇依据哪些官方文件？
 
-TikTok Shop 欧盟学习中心的 GPSR 指南（12 月 7 日更新）、EPR 介绍（10 月 12 日更新）、EPR 分国家要求（12 月 4 日更新）、EPR 代缴服务（12 月 3 日更新）和 Sell Across Europe 指南（11 月 13 日更新）。这些文件都写明不构成法律意见，具体义务建议向专业顾问确认。
+TikTok Shop 欧盟学习中心的 GPSR 指南（12 月 11 日更新）、EPR 介绍（10 月 12 日更新）、EPR 分国家要求（12 月 11 日更新）、EPR 代缴服务（12 月 3 日更新）和 Sell Across Europe 指南（11 月 13 日更新）。这些文件都写明不构成法律意见，具体义务建议向专业顾问确认。
 
 ## 官方规则出处
 
-以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前以商家后台和原文最新版本为准。
+以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前请以商家后台和原文最新版本为准。
 
-- [General Product Safety Regulation (GPSR)](https://seller-de.tiktok.com/university/essay?knowledge_id=738740110133012&default_language=en-GB)（TikTok Shop 欧盟站学习中心，2026-12-07）
+- [General Product Safety Regulation (GPSR)](https://seller-de.tiktok.com/university/essay?knowledge_id=738740110133012&default_language=en-GB)（TikTok Shop 欧盟站学习中心，2026-12-11）
 - [Introduction to Extended Producer Responsibility (EPR)](https://seller-it.tiktok.com/university/essay?knowledge_id=747565906249492&default_language=en-GB)（TikTok Shop 欧盟站学习中心，2026-10-12）
-- [Extended Producer Responsibility (EPR) Requirements per Market](https://seller-it.tiktok.com/university/essay?knowledge_id=4489376130467601)（TikTok Shop 欧盟站学习中心，2026-12-04）
+- [Extended Producer Responsibility (EPR) Requirements per Market](https://seller-it.tiktok.com/university/essay?knowledge_id=4489376130467601)（TikTok Shop 欧盟站学习中心，2026-12-11）
 - [Extended Producer Responsibility - Pay on Behalf (EPR POB)](https://seller-it.tiktok.com/university/essay?knowledge_id=738373761648404)（TikTok Shop 欧盟站学习中心，2026-12-03）
 - [Sell Across Europe](https://seller.tiktokglobalshop.com/university/essay?knowledge_id=3535895299213076&default_language=zh-CN)（TikTok Shop 学习中心（欧洲），2026-11-13）
 
 ## 相关指南
 
 - [TikTok Shop 适合做什么国家？用需求、利润和履约选择市场](./tiktok-shop-country-selection.md)
-- [TikTok Shop 店铺是否侵权？上架前的商标、素材与专利检查](./tiktok-shop-infringement-check.md)
-- [TikTok Shop 商品图能用 AI 做吗？官方 AI 内容规则逐条看（2026 年 12 月）](./tiktok-shop-ai-generated-product-images.md)
+- [TikTok Shop 上架前怎么检查商品是否侵权？商标、素材、专利自查清单](./tiktok-shop-infringement-check.md)
+- [TikTok Shop 商品图能用 AI 做吗？官方 AI 内容规则逐条看](./tiktok-shop-ai-generated-product-images.md)
 
 ---
 

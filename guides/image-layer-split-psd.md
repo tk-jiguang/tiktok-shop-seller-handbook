@@ -1,10 +1,10 @@
-# 一张商品图怎么拆成能改的 PSD？极光 AI「拆图层」用法和价格（2026 年 12 月）
+# 一张商品图怎么拆成能改的 PSD？极光 AI「拆图层」用法和价格
 
 > 打开 vi.91jiguang.com/image-studio/layers，上传一张海报、主图或详情图，选清晰度（1K/2K/4K），AI 会把主体、标题、价格、装饰各自拆成透明 PNG 图层，被挡住的背景补全成底图，可以下载 PSD、PNG 或放到画布。一次按一次计费，和拆出几层无关，1K 压缩 0.17 积分（约 ¥0.17），1K 大约 1 分钟。
 
-- 栏目：TikTok Shop 运营指南 · AI 创作
+- 栏目：运营指南 · AI 商品图与带货视频
 - 作者：TK极光团队
-- 发布：2026-12-11；更新：2026-12-13
+- 发布：2026-12-11；更新：2026-12-23
 - 适合谁看：手里只有成品图、需要改价格、换文案或替换商品的电商运营和设计。
 - 网页版：https://www.91jiguang.com/guides/image-layer-split-psd
 
@@ -47,7 +47,7 @@
 
 1K 大约 1 分钟。我们自己测，2K 大约 2 分钟，4K 大约 3 分半钟。4K 的 PSD 在浏览器里导出要几秒钟，文件 100MB 左右。
 
-按「体验档」¥30 = 30 积分算，1 积分就是 1 元。下表是 2026 年 12 月 13 日的价格，最新以 vi.91jiguang.com/model-pricing 为准。
+按「体验档」¥30 = 30 积分算，1 积分就是 1 元。下表是 2026 年 12 月 23 日的价格，最新以 vi.91jiguang.com/model-pricing 为准。
 
 | 清晰度 | 压缩（默认） | 原图直出 |
 | --- | --- | --- |
@@ -82,10 +82,10 @@
 
 ## 相关指南
 
-- [Nano Banana 3 国内怎么用？8K 商品图多少钱、能做什么（2026 年 12 月）](./nano-banana-3-guide.md)
+- [Nano Banana 3 国内怎么用？8K 商品图多少钱、能做什么](./nano-banana-3-guide.md)
 - [AI生成商品图怎么做？从参考图、提示词到电商场景图的实操指南](./ai-product-image-generator.md)
-- [TikTok 带货视频和商品图用什么 AI 做？极光 AI 创作平台功能和价格（2026 年 12 月）](./jiguang-ai-creation-platform.md)
-- [在 Claude Code、Codex 里批量出商品图和带货视频：极光 AI 接入教程（2026 年 12 月）](./claude-code-codex-ecommerce-ai.md)
+- [TikTok 带货视频和商品图用什么 AI 做？极光 AI 功能和价格](./jiguang-ai-creation-platform.md)
+- [Claude Code、Cursor、Codex 能生成图片和视频吗？极光 AI 接入教程](./claude-code-codex-ecommerce-ai.md)
 
 ---
 

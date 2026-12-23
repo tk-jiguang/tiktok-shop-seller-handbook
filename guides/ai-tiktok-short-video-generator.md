@@ -2,7 +2,7 @@
 
 > 制作 AI带货短视频，可以先整理商品事实和参考图，再把一个真实卖点拆成简短镜头提示词，进入视频生成器提交任务。生成后逐镜检查商品外观和动作，再完成配音、字幕、剪辑与发布前复核。AI视频可用于制作商品展示素材，成片仍需要围绕具体商品和目标受众组织表达。
 
-- 栏目：TikTok Shop 运营指南 · 内容创作
+- 栏目：运营指南 · AI 商品图与带货视频
 - 作者：TK极光团队
 - 发布：2026-07-18；更新：2026-09-06
 - 适合谁看：需要稳定产出 TikTok 带货短视频，但脚本、剪辑或多语言制作人手不足的团队。
@@ -75,8 +75,9 @@ TK极光提供 AI 视频生成入口，可按页面支持的模型和参数创�
 ## 相关指南
 
 - [AI生成商品图怎么做？从参考图、提示词到电商场景图的实操指南](./ai-product-image-generator.md)
+- [AI 带货视频会被限流吗？AI 配音、静态画面、数字人在 TikTok Shop 各是什么规则](./tiktok-shop-ai-video-voice-still-frame-avatar-rules.md)
 - [如何通过 AI 运营 TikTok Shop 店铺？适合自动化与必须人工做的事](./ai-tiktok-shop-operations.md)
-- [TikTok 产品标题怎么优化？兼顾搜索、可读性与合规的写法](./tiktok-product-title-optimization.md)
+- [TikTok Shop 商品标题怎么优化？写法结构、AI 工具和合规检查](./tiktok-product-title-optimization.md)
 
 ---
 

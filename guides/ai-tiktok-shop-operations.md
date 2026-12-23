@@ -2,7 +2,7 @@
 
 > AI 适合处理信息整理、初稿生成、分类、摘要和异常提示，不适合在无人确认的情况下决定价格、合规、库存承诺或最终发布。先选一个高频流程建立“输入事实—AI 初稿—人工复核—结果记录”闭环，再逐步扩展。
 
-- 栏目：TikTok Shop 运营指南 · AI 运营
+- 栏目：运营指南 · 店铺日常运营
 - 作者：TK极光团队
 - 发布：2026-07-18；更新：2026-11-08
 - 适合谁看：希望用 AI 降低重复工作，但不想牺牲商品准确性、合规和团队可控性的运营团队。
@@ -97,7 +97,7 @@ TK极光把商品机会、标题优化、合规提示、商品管理和 AI 内�
 
 ## 官方规则出处
 
-以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前以商家后台和原文最新版本为准。
+以下是本文引用的官方页面，日期是核对时页面显示的更新时间。平台规则按站点和时间变化，操作前请以商家后台和原文最新版本为准。
 
 - [Getting BFCM-Ready with Seller AI](https://seller-us.tiktok.com/university/essay?knowledge_id=2829401964726023)（TikTok Shop 美国站功能指南，2026-11-04）
 - [How Seller Assistant Works](https://seller-us.tiktok.com/university/essay?knowledge_id=6072511163025195)（TikTok Shop 美国站功能指南，2026-09-17）
@@ -105,13 +105,13 @@ TK极光把商品机会、标题优化、合规提示、商品管理和 AI 内�
 - [List with AI](https://seller-uk.tiktok.com/university/essay?knowledge_id=7173670385305366)（TikTok Shop 英国站功能指南，2026-02-13）
 - [AI-Generated Content Restrictions and Requirements](https://seller-us.tiktok.com/university/essay?knowledge_id=491489038501663)（TikTok Shop 美国站政策中心，2026-09-02）
 - [AI-Generated Content Restrictions and Requirements for Product Listings Images](https://seller-us.tiktok.com/university/essay?knowledge_id=5892224899909383)（TikTok Shop 美国站政策中心，2026-09-24）
-- [Product Listing Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=3196690250417921)（TikTok Shop 美国站政策中心，2026-11-06）
-- [[Feature Guide] Seller Analytics | Product Traffic Analysis](https://seller-us.tiktok.com/university/essay?knowledge_id=8090478953219854)（TikTok Shop 美国站功能指南，2026-05-09）
+- [Product Listing Policy](https://seller-us.tiktok.com/university/essay?knowledge_id=3196690250417921)（TikTok Shop 美国站政策中心，2026-12-13）
+- [[Feature Guide] Seller Analytics | Product Traffic Analysis](https://seller-us.tiktok.com/university/essay?knowledge_id=8090478953219854)（TikTok Shop 美国站功能指南，2026-12-12）
 
 ## 相关指南
 
 - [AI生成商品图怎么做？从参考图、提示词到电商场景图的实操指南](./ai-product-image-generator.md)
-- [TikTok 产品标题怎么优化？兼顾搜索、可读性与合规的写法](./tiktok-product-title-optimization.md)
+- [TikTok Shop 商品标题怎么优化？写法结构、AI 工具和合规检查](./tiktok-product-title-optimization.md)
 - [TikTok带货短视频制作：用 AI 完成商品素材到视频的实操流程](./ai-tiktok-short-video-generator.md)
 
 ---
