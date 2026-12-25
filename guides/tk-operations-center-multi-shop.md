@@ -105,7 +105,7 @@ TK运营中心不登录也能打开，看到的是一套完整的演示数据，
 - [TikTok AHR 是什么意思？账号健康分扣分后有什么影响，12 月调了什么](./tiktok-shop-ahr-account-health-rating.md)
 - [TikTok Shop 封店后钱还能提吗？货款冻结多久、保证金怎么退、申诉怎么写](./tiktok-shop-banned-withdrawal-deposit-appeal.md)
 - [TikTok Shop 运营需要哪些工具和插件？一套够用的清单](./tiktok-shop-operation-tools.md)
-- [TK极光插件更新历史：从 1.0 到 3.3.5，一年 34 次更新都加了什么](./tk-jiguang-plugin-update-history.md)
+- [TK极光插件更新历史：从 1.0 到 3.3.7，一年 36 次更新都加了什么](./tk-jiguang-plugin-update-history.md)
 - [TK极光插件支持哪些浏览器？紫鸟、站斧、AdsPower 等 11 款都能装，还有贴牌版本](./tk-jiguang-plugin-browsers-white-label.md)
 
 ---

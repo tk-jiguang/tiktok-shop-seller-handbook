@@ -4,7 +4,7 @@
 
 - 栏目：运营指南 · AI 模型价格与 API
 - 作者：TK极光团队
-- 发布：2026-12-11；更新：2026-12-23
+- 发布：2026-12-11；更新：2026-12-25
 - 适合谁看：已经在用 Claude Code、Codex、Cursor 等 AI Agent，想批量出商品图、带货视频的卖家和技术团队。
 - 网页版：https://www.91jiguang.com/guides/claude-code-codex-ecommerce-ai
 
@@ -90,8 +90,48 @@ curl -X POST "https://vi.91jiguang.com/api/v1/generations" \
   }'
 ```
 
+Python：图生视频，提交、等结果、拿到视频地址（只用标准库）
+
+```python
+import json, os, time, urllib.request, uuid
+
+BASE = "https://vi.91jiguang.com/api/v1"
+KEY = os.environ["AI_MEDIA_API_KEY"]
+
+def call(method, path, body=None, idem=None):
+    headers = {"Authorization": f"Bearer {KEY}", "Content-Type": "application/json"}
+    if idem:
+        headers["Idempotency-Key"] = idem
+    data = json.dumps(body).encode() if body is not None else None
+    req = urllib.request.Request(BASE + path, data=data, method=method, headers=headers)
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        return json.load(resp)["data"]
+
+body = {
+    "model": "seedance-2.5-flash",
+    "input": {
+        "prompt": "手拿起桌上的折叠收纳箱，展开后放进衣服，镜头缓慢推近",
+        "images": ["https://你的图片地址/box.jpg"],  # 文生视频就删掉这一行
+    },
+    "parameters": {"duration": 10, "resolution": "480p", "aspect_ratio": "9:16"},
+}
+
+print(call("POST", "/generations?validate_only=true", body))  # 先试算，不扣积分
+
+task = call("POST", "/generations", body, idem=str(uuid.uuid4()))
+while task["status"] not in ("succeeded", "failed", "canceled"):
+    time.sleep(10)
+    task = call("GET", f"/generations/{task['id']}")
+
+if task["status"] == "succeeded":
+    print([asset["url"] for asset in task["output"]["assets"]])
+else:
+    print(task["status"], task.get("error"))  # 失败会自动退回积分
+```
+
 - 图片一般 1 分钟左右，视频一般 3–10 分钟，忙的时候会更久。没到结束状态前不要重新提交，接着查原来的任务 ID
 - 网络断了要重试，就用同一个 Idempotency-Key 和同样的请求内容，不会重复扣积分
+- Python 示例换成 Veo 3.1 Lite：model 写 unified-veo-3.1-lite，parameters 去掉 duration（固定 8 秒），resolution 写 720p，再加上 mode：首帧图生视频写 first-frame，文生视频写 text-to-video
 - 参考图放在 input.images，可以直接写公开的图片链接；参考视频和参考音频要先用 POST /api/v1/uploads 上传，再把素材 ID 放进 input.videos、input.audios
 - 不是每个模型都收参考视频和音频，看 /api/v1/models 里这个模型的 input，没有的字段传了会被拒
 
@@ -146,6 +186,10 @@ GitHub 仓库 tk-jiguang/jiguang-ai-skills（MIT 许可）把电商卖家常做�
 ### Skills 收费吗？
 
 Skills 仓库本身免费开源，用它出图出视频时按极光 AI 的积分扣费。
+
+### 哪个 MCP 最适合用来生成图片和视频？
+
+看你要用几个模型。只用一家的模型，装这家官方的 MCP 就行。图片、视频都要做，还想换模型比效果，选能一个 Key 调多个模型的，再看提交前能不能查价、失败退不退费。极光 AI 的 MCP 属于后一种：在售的图片和视频模型都能调，查模型和价格不扣积分，生成失败自动退回。
 
 ## 相关指南
 

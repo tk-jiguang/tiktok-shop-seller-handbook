@@ -109,12 +109,13 @@ TK极光插件负责把商品和商机匹配起来，成批提交。面板上的
 
 - [How to Use Product Opportunities](https://seller-us.tiktok.com/university/essay?knowledge_id=4371484668528427)（TikTok Shop 美国站功能指南，2026-08-25）
 - [Product Opportunities](https://seller-uk.tiktok.com/university/essay?knowledge_id=6708711637288736)（TikTok Shop 英国站功能指南，2025-11-24）
-- [Product Opportunities](https://seller-th.tiktok.com/university/essay?knowledge_id=5392533568423682)（TikTok Shop 东南亚站功能指南（泰国站页面），2026-06-09）
+- [商品机会](https://seller.tiktokglobalshop.com/university/essay?knowledge_id=7450092603803393&default_language=zh-CN)（TikTok Shop 东南亚站功能指南（跨境学习中心中文版），2026-06-09）
 - [Submit Product via Opportunity](https://partner.tiktokshop.com/docv2/page/submit-product-via-opportunity-202604)（TikTok Shop 开放平台文档，2026-12-22）
 - [Get Submission Records](https://partner.tiktokshop.com/docv2/page/get-submission-records-202604)（TikTok Shop 开放平台文档，2026-12-22）
 
 ## 相关指南
 
+- [TikTok Shop 商机批量提报失败、商品被跳过是什么原因？常见原因和排查方法](./tiktok-shop-bulk-opportunity-submission-failed.md)
 - [TikTok Shop 商品机会批量提报用什么工具或插件？做法、选择与排查](./tiktok-product-opportunity-submission.md)
 - [TikTok Shop 商品标题怎么优化？写法结构、AI 工具和合规检查](./tiktok-product-title-optimization.md)
 - [TikTok Shop 上架前怎么检查商品是否侵权？商标、素材、专利自查清单](./tiktok-shop-infringement-check.md)

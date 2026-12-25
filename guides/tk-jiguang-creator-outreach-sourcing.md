@@ -86,7 +86,7 @@ TK极光插件从首发就带着选品采集，下面是几个常用的入口。
 - [TikTok 达人邀约额度怎么算？在哪里看、用完了怎么办（2026 年 10 月新规则）](./tiktok-shop-creator-invite-quota.md)
 - [TikTok Shop 选品怎么选？用商品机会和市场数据建立选品框架](./tiktok-shop-product-selection.md)
 - [TikTok Shop 多店铺怎么管？TK运营中心把违规、健康分、保证金和回款放进一个后台](./tk-operations-center-multi-shop.md)
-- [TK极光插件更新历史：从 1.0 到 3.3.5，一年 34 次更新都加了什么](./tk-jiguang-plugin-update-history.md)
+- [TK极光插件更新历史：从 1.0 到 3.3.7，一年 36 次更新都加了什么](./tk-jiguang-plugin-update-history.md)
 
 ---
 
