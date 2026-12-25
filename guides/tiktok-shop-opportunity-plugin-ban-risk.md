@@ -115,7 +115,7 @@
 
 按关店和限流写得最多的原因，先把这几件事做好。
 
-- 新店先交保证金、过完资料核验，再开始批量提报
+- 新店先把资料核验做完，要交保证金的站点先交上，再开始批量提报
 - 只报在售、有库存、类目和款式对得上的商品，不拿不相关的商品凑数
 - 标题不加别人的品牌词，上架前先查一遍侵权
 - 商品信息先补到达标，通过以后才有机会拿到流量支持
@@ -126,7 +126,7 @@
 
 ### 用 TK极光会不会导致店铺被封号或限流？
 
-没有查到因为提报被封号、限流的店；有些店被关后查不到原因，这部分没法判断。我们查的是店铺同步过来的 11 万多条违规记录（截至 2026 年 12 月 25 日），关店和限流的原因没有一条写的是提报。秒杀、折扣、达人邀约没有单独统计。TK极光是第三方插件，多数站点的条款限制用插件或自动化工具访问平台，用之前先看自己站点的条款。
+没有查到因为提报被封号、限流的店；有些店被关后查不到原因，这部分没法判断。我们查的是店铺同步过来的 11 万多条违规记录（截至 2026 年 12 月 25 日），关店和限流的原因没有一条写的是提报，也没有写达人邀约的。秒杀、折扣没有单独统计。TK极光是第三方插件，多数站点的条款限制用插件或自动化工具访问平台，用之前先看自己站点的条款。
 
 ### 插件和 ERP 哪个更安全，会不会导致店铺被封？
 
@@ -168,7 +168,7 @@
 - [客户服务规则（东南亚、英国）](https://seller.tiktokglobalshop.com/university/essay?knowledge_id=6837844782073601&default_language=zh-CN)（TikTok Shop 跨境规则中心，第 4.2.9 条，2026-04-22）
 - [欧盟客户服务政策](https://seller.tiktokglobalshop.com/university/essay?knowledge_id=378327500228368&default_language=zh-CN)（TikTok Shop 跨境规则中心，2026-06-17）
 - [买家沟通政策（日本）](https://seller.tiktokglobalshop.com/university/essay?knowledge_id=7380038555338512&default_language=zh-CN)（TikTok Shop 跨境规则中心，2026-05-06）
-- [TikTok Shop Seller Terms of Service (PH)](https://seller-ph.tiktok.com/university/essay?knowledge_id=1413679960082177&lang=en)（TikTok Shop 菲律宾站商家协议，2026-10-26）
+- [TikTok Shop Seller Terms of Service (PH)](https://seller-ph.tiktok.com/university/essay?knowledge_id=1413679960082177&lang=en)（TikTok Shop 菲律宾站商家协议（新加坡、马来西亚、泰国、越南站各有一份，这里引用的几条都一样），2026-10-26）
 - [Customer Communication Policy](https://seller-my.tiktok.com/university/essay?knowledge_id=7374147923511056&lang=en)（TikTok Shop 东南亚本土店买家沟通规则（马来西亚站页面），2026-07-01）
 - [Seller Terms of Service](https://seller-mx.tiktok.com/university/essay?knowledge_id=6295443664750337&lang=en)（TikTok Shop 墨西哥站商家协议，2026-10-30）
 - [Termos de Serviço do Vendedor](https://seller-br.tiktok.com/university/essay?knowledge_id=3268441302615809)（TikTok Shop 巴西站商家协议，2026-12-23）
@@ -183,6 +183,7 @@
 ## 相关指南
 
 - [TikTok Shop 商机批量提报失败、商品被跳过是什么原因？常见原因和排查方法](./tiktok-shop-bulk-opportunity-submission-failed.md)
+- [TikTok 批量邀约达人会被限流、封号吗？看 11 万条违规记录和各站规定](./tiktok-shop-creator-invite-ban-risk.md)
 - [TikTok AHR 是什么意思？账号健康分扣分后有什么影响，12 月调了什么](./tiktok-shop-ahr-account-health-rating.md)
 - [TikTok Shop 封店后钱还能提吗？货款冻结多久、保证金怎么退、申诉怎么写](./tiktok-shop-banned-withdrawal-deposit-appeal.md)
 - [TK极光插件靠谱吗、值得用吗？主体、收费和适合的店](./tk-jiguang-worth-it.md)
